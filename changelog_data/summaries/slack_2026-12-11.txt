@@ -1,0 +1,21 @@
+Weekly Changelog Summary* (2026-12-04 to 2026-12-11)
+
+• 21 of 195 repos with activity
+• 154 commits | 162 PRs | 35 issues
+
+*Key Changes:*
+• libyears: Fixed Keep every retained unmeasurable Maven Declared occurrence individually visible
+• libyears: Fixed Align ordinary Maven Declared measurements in a module-qualified table with
+• libyears: Changed Keep ordinary directory reports focused on positively relevant ecosystems, with
+• libyears: Added Add an explicit extended SBOM metadata budget for larger local inventories,
+• libyears: Added Measure a separate local CycloneDX JSON 1.5 SBOM inventory using supported exact
+• libyears: Changed Upgrade JSON output from schema v2 to schema v3. This is an intentional
+• codejson-schemas: Added `identifier` field — a persistent unique ID used to track an asset across renames/migrations. Added to `properties` (right after `name`) and to `required`.
+• codejson-schemas: Added `downloads` property added to `reuseFrequency.properties`, alongside the existing `forks` and `clones`.
+
+*Most Active Repos:*
+• *emmy-app*: 32 commits, 53 PRs
+• *fast-facts-2.0*: 53 commits, 5 PRs
+• *iv-cbv-payroll*: 1 commits, 29 PRs
+• *mint-app*: 7 commits, 20 PRs
+• *year-in-review*: 20 commits, 6 PRs
