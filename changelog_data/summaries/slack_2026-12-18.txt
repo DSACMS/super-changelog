@@ -1,0 +1,21 @@
+Weekly Changelog Summary* (2026-12-11 to 2026-12-18)
+
+• 24 of 195 repos with activity
+• 86 commits | 105 PRs | 3 issues
+
+*Key Changes:*
+• libyears: Added Run the automatic Python fresh resolution preview directly from a trusted
+• libyears: Fixed Keep every retained unmeasurable Maven Declared occurrence individually visible
+• libyears: Fixed Align ordinary Maven Declared measurements in a module-qualified table with
+• libyears: Changed JSON consumers should accept **schema 4** for every scan. Python rows measured
+• libyears: Added A regular installation in a CPython 3.11 macOS arm64 virtual environment
+• libyears: Added On the public metrics checkout, static Python coverage was 0/7. The cold
+• libyears: Changed Schema v3 introduced ecosystem identifiers, per-ecosystem summaries,
+• outbounder: Added **`outbounder check`** for a copy on your computer, `ORG/REPO`, or a GitHub URL, with `--tier 1`. It writes `checklist.md` and `report.json` to the output folder and prints a short summary. Exit codes: 0 clear, 1 blocked, 2 couldn't run, 3 invalid decisions file.
+
+*Most Active Repos:*
+• *emmy-app*: 33 commits, 42 PRs
+• *mint-app*: 8 commits, 25 PRs
+• *fast-facts-2.0*: 9 commits, 3 PRs
+• *codejson-form*: 5 commits, 3 PRs
+• *libyears*: 7 commits, 0 PRs

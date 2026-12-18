@@ -1,0 +1,2947 @@
+{
+  "DSACMS": {
+    "repos": [
+      {
+        "name": "open",
+        "url": "https://github.com/DSACMS/open",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "drive2gource",
+        "url": "https://github.com/DSACMS/drive2gource",
+        "description": "Moved to CMSgov Org: https://github.com/CMSgov/drive2gource",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "iv-doc-uploader",
+        "url": "https://github.com/DSACMS/iv-doc-uploader",
+        "description": "A home for the suite of income verification related projects the DSAC and Facing Finical Shock teams are collaborating on",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "income-reporting-playbook",
+        "url": "https://github.com/DSACMS/income-reporting-playbook",
+        "description": "The Income Reporting Playbook will offer guidance and templates to improve the client experience of providing income during benefit applications and renewals. It is currently being developed by Nava in conjunction with USDS and DSAC.",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "iv-cbv-payroll",
+        "url": "https://github.com/DSACMS/iv-cbv-payroll",
+        "description": "Eligibility Made Easy (Emmy) using Consent-Based Verification (CBV) is a prototype that allows benefit applicants to verify their income directly using payroll providers. It is currently being piloted for testing and validation purposes.",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "interagency-research-ops",
+        "url": "https://github.com/DSACMS/interagency-research-ops",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "pycon-poster-2024",
+        "url": "https://github.com/DSACMS/pycon-poster-2024",
+        "description": "Poster for PyCon 2024 Session about Establishing Repository Baselines",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "iv-verify",
+        "url": "https://github.com/DSACMS/iv-verify",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "iv-delivery",
+        "url": "https://github.com/DSACMS/iv-delivery",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "repodive-tools",
+        "url": "https://github.com/DSACMS/repodive-tools",
+        "description": "Scripts and tools to gather information about git repositories.",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "Add tool scripts",
+            "url": "https://github.com/DSACMS/repodive-tools/pull/28",
+            "created_at": "2026-10-08T13:31:39+00:00",
+            "updated_at": "2026-12-14T21:37:49+00:00",
+            "merged_at": "2026-12-14T21:37:49+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "DinneK",
+            "is_new": false
+          }
+        ],
+        "commits": [
+          {
+            "message": "Merge pull request #28 from DSACMS/add-new-scripts\n\nAdd tool scripts",
+            "url": "https://github.com/DSACMS/repodive-tools/commit/4638c2fc76ce6f32cb3cdfbd7ae120fdf2003326",
+            "author": "Dinne Kopelevich",
+            "created_at": "2026-12-14T21:37:48+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [
+          "dsacms-tier1",
+          "cms-oss-tier1",
+          "featured"
+        ],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "automated-codejson-generator",
+        "url": "https://github.com/DSACMS/automated-codejson-generator",
+        "description": "Github Action that allows for automated code.json creation and maintenance ",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "chore: update federal dependency list",
+            "url": "https://github.com/DSACMS/automated-codejson-generator/pull/154",
+            "created_at": "2026-08-31T14:59:34+00:00",
+            "updated_at": "2026-12-15T00:44:15+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "github-actions[bot]",
+            "is_new": false
+          }
+        ],
+        "commits": [],
+        "releases": [],
+        "topics": [
+          "code-json",
+          "dsacms-tier3"
+        ],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "super-changelog",
+        "url": "https://github.com/DSACMS/super-changelog",
+        "description": "SuperChangelog is a tool for aggregating CHANGELOG.md files from individual repositories into one SUPERCHANGELOG",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "\ud83d\udccb Changelog Summary: 2026-12-04 to 2026-12-11",
+            "url": "https://github.com/DSACMS/super-changelog/pull/198",
+            "created_at": "2026-12-11T14:14:02+00:00",
+            "updated_at": "2026-12-11T14:14:03+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "super-changelog-bot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Weekly Changelog Summary: 2026-12-04 to 2026-12-11",
+            "url": "https://github.com/DSACMS/super-changelog/pull/197",
+            "created_at": "2026-12-11T14:14:01+00:00",
+            "updated_at": "2026-12-11T14:14:03+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "super-changelog-bot[bot]",
+            "is_new": true
+          }
+        ],
+        "commits": [],
+        "releases": [],
+        "topics": [
+          "cmsgov",
+          "cmsoss-tier3",
+          "commops",
+          "ospo",
+          "superchangelog",
+          "featured"
+        ],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "durc_is_crud",
+        "url": "https://github.com/DSACMS/durc_is_crud",
+        "description": "Python version of DURC",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "pra-guides",
+        "url": "https://github.com/DSACMS/pra-guides",
+        "description": "PRA Guides is a static Eleventy site providing clear, structured guidance and resources for Paperwork Reduction Act compliance.",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "caseworkerportal",
+        "url": "https://github.com/DSACMS/caseworkerportal",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "fast-facts-2.0",
+        "url": "https://github.com/DSACMS/fast-facts-2.0",
+        "description": "Reimagining CMS Fast Facts communication of summary information",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "Dev tooltip shares",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/pull/83",
+            "created_at": "2026-12-11T21:02:24+00:00",
+            "updated_at": "2026-12-11T21:03:45+00:00",
+            "merged_at": "2026-12-11T21:03:41+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "achafetz",
+            "is_new": true
+          },
+          {
+            "title": "feat: fixes icon sizing",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/pull/82",
+            "created_at": "2026-12-11T17:27:48+00:00",
+            "updated_at": "2026-12-11T17:44:27+00:00",
+            "merged_at": "2026-12-11T17:44:23+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "achafetz",
+            "is_new": true
+          },
+          {
+            "title": "Dev documentation",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/pull/81",
+            "created_at": "2026-12-11T17:03:09+00:00",
+            "updated_at": "2026-12-11T17:09:06+00:00",
+            "merged_at": "2026-12-11T17:09:06+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "achafetz",
+            "is_new": true
+          }
+        ],
+        "commits": [
+          {
+            "message": "Merge pull request #83 from DSACMS/dev_tooltip_shares\n\nDev tooltip shares",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/commit/a8eb6e585965ecc857311f192f3158edb5020500",
+            "author": "Aaron Chafetz",
+            "created_at": "2026-12-11T21:03:41+00:00"
+          },
+          {
+            "message": "feat: include shares in medicare + medicare disagg trends",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/commit/0b81f10000b896b203624c8ce8f01c9c1a2a93eb",
+            "author": "Aaron Chafetz",
+            "created_at": "2026-12-11T20:57:49+00:00"
+          },
+          {
+            "message": "feat: add shares to bar charts",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/commit/a63cc2fa96947ed9b58f713f7cb567dd68484c8a",
+            "author": "Aaron Chafetz",
+            "created_at": "2026-12-11T20:30:51+00:00"
+          },
+          {
+            "message": "Merge pull request #82 from DSACMS/dev_iconsizing\n\nfeat: fixes icon sizing",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/commit/20567b6b550172d257950807c4ae9cb7043da159",
+            "author": "Aaron Chafetz",
+            "created_at": "2026-12-11T17:44:22+00:00"
+          },
+          {
+            "message": "feat: fixes icon sizing",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/commit/2acf8fe3587c59b64f3ead3b100ccdb9d129e200",
+            "author": "Aaron Chafetz",
+            "created_at": "2026-12-11T17:26:44+00:00"
+          },
+          {
+            "message": "Merge pull request #81 from DSACMS/dev_documentation\n\nDev documentation",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/commit/fa9337d3ccfc5c4d9c6e9515660ccefe4fd447a9",
+            "author": "Aaron Chafetz",
+            "created_at": "2026-12-11T17:09:05+00:00"
+          },
+          {
+            "message": "feat: build a markdown version of the data dictionary",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/commit/56b551b8a654866ec3bd498db7b1c8d9e5a8e34f",
+            "author": "Aaron Chafetz",
+            "created_at": "2026-12-11T16:51:58+00:00"
+          },
+          {
+            "message": "doc: add a pipeline map for showing lineage",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/commit/53cb6a85c8f72007e478acae4779ec72f1ce0135",
+            "author": "Aaron Chafetz",
+            "created_at": "2026-12-11T16:15:37+00:00"
+          },
+          {
+            "message": "feat: make the subtitle (release) dynamic",
+            "url": "https://github.com/DSACMS/fast-facts-2.0/commit/8328bd4e694d833364151650bcaada9d2728c199",
+            "author": "Aaron Chafetz",
+            "created_at": "2026-12-11T14:39:17+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [
+          "dsacms-tier2"
+        ],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "MedicareClaimsPricerSource",
+        "url": "https://github.com/DSACMS/MedicareClaimsPricerSource",
+        "description": "This repository provides CMS's Original Medicare claims pricing software, including source code and executable JARs.",
+        "archived": false,
+        "issues": [
+          {
+            "title": "README links to files and folders that don't exist",
+            "url": "https://github.com/DSACMS/MedicareClaimsPricerSource/issues/7",
+            "created_at": "2026-12-12T07:38:56+00:00",
+            "state": "open",
+            "author": "gerardrecinto",
+            "is_new": true
+          }
+        ],
+        "pulls": [
+          {
+            "title": "Remove __MACOSX folders from ltch and opps binary directories",
+            "url": "https://github.com/DSACMS/MedicareClaimsPricerSource/pull/6",
+            "created_at": "2026-12-12T07:38:54+00:00",
+            "updated_at": "2026-12-14T20:30:06+00:00",
+            "merged_at": "2026-12-14T20:30:06+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "gerardrecinto",
+            "is_new": true
+          },
+          {
+            "title": "README: link pricer directories, per-pricer READMEs don't exist",
+            "url": "https://github.com/DSACMS/MedicareClaimsPricerSource/pull/5",
+            "created_at": "2026-12-12T07:38:51+00:00",
+            "updated_at": "2026-12-14T20:29:39+00:00",
+            "merged_at": "2026-12-14T20:29:38+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "gerardrecinto",
+            "is_new": true
+          }
+        ],
+        "commits": [
+          {
+            "message": "Merge pull request #6 from gerardrecinto/remove-macosx-junk\n\nRemove __MACOSX folders from ltch and opps binary directories",
+            "url": "https://github.com/DSACMS/MedicareClaimsPricerSource/commit/3ebfbb9fa7b21d3ecce9bd6668eeb76cf27a132c",
+            "author": "Sachin Panayil",
+            "created_at": "2026-12-14T20:30:05+00:00"
+          },
+          {
+            "message": "Merge pull request #5 from gerardrecinto/fix-pricer-readme-links\n\nREADME: link pricer directories, per-pricer READMEs don't exist",
+            "url": "https://github.com/DSACMS/MedicareClaimsPricerSource/commit/e9e86ff9da6cf2700866a7bab796e33735f9dece",
+            "author": "Sachin Panayil",
+            "created_at": "2026-12-14T20:29:38+00:00"
+          },
+          {
+            "message": "Remove __MACOSX folders from the ltch and opps binary directories\n\nThese are AppleDouble files (._RUNNING.md and ._*.jar) left over from\nunzipping on macOS. They are not real files and the ._*.jar entries\nlook like duplicate JARs in a directory listing.\n\nThanks,\nGerard",
+            "url": "https://github.com/DSACMS/MedicareClaimsPricerSource/commit/c8a0362985c3b1999bb578f424f1d65fb23359b9",
+            "author": "Gerard Louis Recinto",
+            "created_at": "2026-12-12T07:38:34+00:00"
+          },
+          {
+            "message": "README: link pricer directories, the per-pricer READMEs don't exist\n\nThe Directory column linked to <pricer>/README.md for all ten pricers,\nand none of those files exist, so every link 404s. Link the directory\ninstead.\n\nThanks,\nGerard",
+            "url": "https://github.com/DSACMS/MedicareClaimsPricerSource/commit/05a0e1a5d3ce0c652dacaaf909b1082e3f5d7807",
+            "author": "Gerard Louis Recinto",
+            "created_at": "2026-12-12T07:38:33+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [
+          "claims",
+          "cmsgov",
+          "medicare",
+          "pricer"
+        ],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "year-in-review",
+        "url": "https://github.com/DSACMS/year-in-review",
+        "description": "Generate a prototype \"Year in Review\" report of the OSPO's activity and impact.",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "Add per-project configs and pages",
+            "url": "https://github.com/DSACMS/year-in-review/pull/14",
+            "created_at": "2026-12-16T23:34:30+00:00",
+            "updated_at": "2026-12-16T23:35:25+00:00",
+            "merged_at": null,
+            "state": "closed",
+            "merged": false,
+            "author": "meganforbes",
+            "is_new": true
+          },
+          {
+            "title": "Workflows: Create a workflow to run the tests",
+            "url": "https://github.com/DSACMS/year-in-review/pull/13",
+            "created_at": "2026-12-10T21:33:52+00:00",
+            "updated_at": "2026-12-11T16:46:47+00:00",
+            "merged_at": "2026-12-11T16:46:42+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "natalialuzuriaga",
+            "is_new": false
+          }
+        ],
+        "commits": [
+          {
+            "message": "Merge pull request #13 from DSACMS/DSACMS/workflows\n\nWorkflows: Create a workflow to run the tests",
+            "url": "https://github.com/DSACMS/year-in-review/commit/ba0fd3bd6b8d23586e48ebc60f8ff6d3302d8797",
+            "author": "decause-gov",
+            "created_at": "2026-12-11T16:46:41+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "web-form-template",
+        "url": "https://github.com/DSACMS/web-form-template",
+        "description": "A Static Web Form Template that uses USWDS",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "Form: Add new dropdown select component for single select questions",
+            "url": "https://github.com/DSACMS/web-form-template/pull/6",
+            "created_at": "2026-12-10T20:52:22+00:00",
+            "updated_at": "2026-12-14T17:37:11+00:00",
+            "merged_at": "2026-12-14T17:37:11+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "natalialuzuriaga",
+            "is_new": false
+          }
+        ],
+        "commits": [
+          {
+            "message": "Merge pull request #6 from DSACMS/DSACMS/select-component\n\nForm: Add new dropdown select component for single select questions",
+            "url": "https://github.com/DSACMS/web-form-template/commit/d75966c6c038ae5afa7d713fe5e9f1c44eb191d6",
+            "author": "Natalia Luzuriaga",
+            "created_at": "2026-12-14T17:37:10+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "metrics-data",
+        "url": "https://github.com/DSACMS/metrics-data",
+        "description": "A repository to hold various metrics data",
+        "archived": false,
+        "issues": [],
+        "pulls": [],
+        "commits": [
+          {
+            "message": "Add weekly changelog data for 2026-12-11\n\nSigned-off-by: GitHub Action <action@github.com>",
+            "url": "https://github.com/DSACMS/metrics-data/commit/e244210f0cd4a1b2051b21be829b1748eb992a79",
+            "author": "GitHub Action",
+            "created_at": "2026-12-11T14:13:51+00:00"
+          },
+          {
+            "message": "Add weekly changelog data for 2026-12-11\n\nSigned-off-by: GitHub Action <action@github.com>",
+            "url": "https://github.com/DSACMS/metrics-data/commit/f3f0093c9e9fa7b7788ecae0641ced2cc389e431",
+            "author": "GitHub Action",
+            "created_at": "2026-12-11T14:13:48+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "libyears",
+        "url": "https://github.com/DSACMS/libyears",
+        "description": "Attempt at implementing CHAOSS metric libyears as a standalone python library",
+        "archived": false,
+        "issues": [],
+        "pulls": [],
+        "commits": [
+          {
+            "message": "build(release): prepare Libyears 0.2.1\n\nRelease the checkout preview with the same resolver pins and reporting as the wheel. Record fixture parity in the release checks.",
+            "url": "https://github.com/DSACMS/libyears/commit/2e74fe4340efd68e94804162b132763cf1e575ec",
+            "author": "decause-gov",
+            "created_at": "2026-12-16T23:12:38+00:00"
+          },
+          {
+            "message": "feat(python): enable fresh resolution from a trusted checkout\n\nBind the isolated worker to the active Libyears package and load the pinned tools from the qualified virtualenv. Keep static scans available with only the standard library.\n\nSDD: 009-python-fresh-resolution",
+            "url": "https://github.com/DSACMS/libyears/commit/49b53fdfd1cf9a943d1c5c8544d43d2a8d7ae5db",
+            "author": "decause-gov",
+            "created_at": "2026-12-16T23:08:54+00:00"
+          },
+          {
+            "message": "test(python): isolate preview scan checks from host capabilities\n\nExercise source refusal with the destination boundary available. Verify the ordinary scan preserves static findings before launch when nonblocking reads are unavailable, and retain the real declaration recheck on capable hosts.",
+            "url": "https://github.com/DSACMS/libyears/commit/70c2b6edf12b2174093dffd01f5718e61b20df3d",
+            "author": "decause-gov",
+            "created_at": "2026-12-16T17:53:02+00:00"
+          },
+          {
+            "message": "build(release): prepare Libyears 0.2.0\n\nCarry the accepted Feature 009 implementation and its cold live evidence into the versioned wheel. Record schema 4 and the automatic Python fallback in the release notes.\n\nBREAKING CHANGE: Consumers of Libyears JSON must accept schema version 4.",
+            "url": "https://github.com/DSACMS/libyears/commit/0fe075b1283aa57551772ac4350e276779e345b4",
+            "author": "decause-gov",
+            "created_at": "2026-12-16T15:54:39+00:00"
+          },
+          {
+            "message": "docs(release): record approval for the Python fresh resolution preview\n\nRecord the accepted C2 build, cold live evidence, schema 4 migration and remaining publication decision for Feature 009.",
+            "url": "https://github.com/DSACMS/libyears/commit/cce1d1440fc7fa67d9a3d49b908f2b2cdba78856",
+            "author": "decause-gov",
+            "created_at": "2026-12-16T15:46:26+00:00"
+          },
+          {
+            "message": "docs(python): record cold installed preview acceptance\n\nRecord the live PyPI comparisons for seven direct metrics declarations, the production worker's request counts and the remaining human release gate.",
+            "url": "https://github.com/DSACMS/libyears/commit/9e33a482ae12c543434f82b8d7ff4e599de41ddd",
+            "author": "decause-gov",
+            "created_at": "2026-12-16T14:59:48+00:00"
+          },
+          {
+            "message": "feat(python): measure fresh direct selections after static scans\n\nSDD: 009-python-fresh-resolution/T004\n\nBREAKING CHANGE: JSON reports use schema 4. Python and repository totals can include explicitly attributed fresh resolution preview ages.",
+            "url": "https://github.com/DSACMS/libyears/commit/bb6a95569f17d11ad0fdc1cc015e82ff1cc0532a",
+            "author": "decause-gov",
+            "created_at": "2026-12-16T14:37:55+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": [
+          {
+            "version": "0.2.1",
+            "date": "2026-12-16",
+            "changes": [
+              {
+                "category": "Added",
+                "items": [
+                  "Run the automatic Python fresh resolution preview directly from a trusted"
+                ]
+              }
+            ]
+          },
+          {
+            "version": "0.2.0",
+            "date": "2026-12-16",
+            "changes": [
+              {
+                "category": "Fixed",
+                "items": [
+                  "Keep every retained unmeasurable Maven Declared occurrence individually visible",
+                  "Align ordinary Maven Declared measurements in a module-qualified table with",
+                  "Align human-readable dependency tables using the displayed headers and values,"
+                ]
+              },
+              {
+                "category": "Security",
+                "items": [
+                  "Prevent pathological backtracking when classifying npm registry versions,"
+                ]
+              },
+              {
+                "category": "Changed",
+                "items": [
+                  "JSON consumers should accept **schema 4** for every scan. Python rows measured",
+                  "Keep ordinary directory reports focused on positively relevant ecosystems, with",
+                  "Document durable private storage for explicitly supplied approved CA bundles,",
+                  "Ordinary NuGet scans can date qualified selected versions against a disclosed",
+                  "Measure accepted NuGet project/lock snapshots with explicit package-specific",
+                  "Ordinary directory scans automatically attempt bounded NuGet project sources."
+                ]
+              },
+              {
+                "category": "Added",
+                "items": [
+                  "A regular installation in a CPython 3.11 macOS arm64 virtual environment",
+                  "On the public metrics checkout, static Python coverage was 0/7. The cold",
+                  "Add an explicit extended SBOM metadata budget for larger local inventories,",
+                  "Measure a separate local CycloneDX JSON 1.5 SBOM inventory using supported exact",
+                  "Accept explicitly supplied, byte-bound Maven parent/BOM documents through",
+                  "Automatically report independent Maven Declared / Observed dependency-age views",
+                  "Automatically select qualified current NuGet repository project/lock snapshots",
+                  "Accept an explicitly bound resolved NuGet snapshot as a population fallback when",
+                  "Accept explicit per-project supplier witnesses with repeatable",
+                  "Measure explicitly selected NuGet project snapshots with `--nuget-project`",
+                  "Measure explicitly selected declared Ruby groups with repeatable",
+                  "Measure direct RubyGems dependencies from a bounded root `Gemfile.lock` snapshot,",
+                  "Use root Yarn Classic v1 `yarn.lock` evidence to measure direct npm production",
+                  "Scan direct npm production dependencies from the root `package.json`, using",
+                  "Scan npm and PyPI dependencies together, with repository-wide and",
+                  "Report source discovery failures separately from dependency-level",
+                  "Use shared verified HTTPS registry transport for PyPI and npm metadata"
+                ]
+              },
+              {
+                "category": "Changed",
+                "items": [
+                  "Schema v3 introduced ecosystem identifiers, per-ecosystem summaries,"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "outbounder",
+        "url": "https://github.com/DSACMS/outbounder",
+        "description": "CLI tool that automates the CMS OSPO Outbound Checklist",
+        "archived": false,
+        "issues": [],
+        "pulls": [],
+        "commits": [
+          {
+            "message": "adding accuracy suite",
+            "url": "https://github.com/DSACMS/outbounder/commit/8f462bc6d489859e6aac25d7941983695988b55a",
+            "author": "Sachin Panayil",
+            "created_at": "2026-12-11T19:04:58+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": [
+          {
+            "version": "0.1.0",
+            "date": null,
+            "changes": [
+              {
+                "category": "Added",
+                "items": [
+                  "**`outbounder check`** for a copy on your computer, `ORG/REPO`, or a GitHub URL, with `--tier 1`. It writes `checklist.md` and `report.json` to the output folder and prints a short summary. Exit codes: 0 clear, 1 blocked, 2 couldn't run, 3 invalid decisions file.",
+                  "**Repository hygiene checks**, using the Tier 1 rules from repo-scaffolder (`repo-scaffolder@172e445ce022`). Each required section must really be there and really be filled in: not missing, commented out, empty or still template text. While teams move over, the checklist also shows what repolinter would have said.",
+                  "**code.json checks:** valid against the CMS schema (codejson-core 0.3.0), required fields filled in, and agreeing with the repo on tier, license, repo URL, usage type, languages and GitHub topics.",
+                  "**Commit history checks** over every branch, tag and old pull request: secrets (gitleaks 8.30.1 with its built-in rules plus CMS's rules), PII numbers with format and checksum rules, internal URLs and IP addresses, credential files, data files, rude language, personal email addresses and gitleaks suppressions.",
+                  "**A fix plan** for history findings: rotate, remove from the current files, then clean up the history or start fresh (recommended when more than 5 files or more than 20 commits are affected), then ask GitHub Support to remove old pull request copies.",
+                  "**`outbounder decide`** to record overrides, false positives and host decisions in `decisions.yaml`, each with a reason and a name. Agents can suggest decisions with `--suggest`; only a person confirms them.",
+                  "**`outbounder doctor`** to check Node, git, gitleaks, the GitHub token and GitHub access, and `--install-gitleaks` to install the pinned gitleaks with a verified checksum.",
+                  "**`report.json` schema `outbounder-report/v1`**, published as `schema/report.schema.json` and described in [docs/REPORT.md](docs/REPORT.md).",
+                  "**An accuracy suite:** a planted-problems repo, tests for the same result across runs, folders, time zones and locales, \"Couldn't check\" tests, a canary test for leaked values, and `scripts/accuracy-run.ts` for comparing past outbounds ([docs/ACCURACY.md](docs/ACCURACY.md))."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "period": {
+      "start": "2026-12-11",
+      "end": "2026-12-18"
+    },
+    "generated_at": "2026-12-18T04:09:36.665527+00:00",
+    "total_repo_count": 107
+  },
+  "GSA-SHARE-IT": {
+    "repos": [
+      {
+        "name": "codejson-form",
+        "url": "https://github.com/GSA-SHARE-IT/codejson-form",
+        "description": "Form to generate code.json",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "Workflows: Add environment to deploy job in checks.yml",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-form/pull/11",
+            "created_at": "2026-12-17T12:24:41+00:00",
+            "updated_at": "2026-12-17T18:36:32+00:00",
+            "merged_at": "2026-12-17T18:36:32+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "natalialuzuriaga",
+            "is_new": true
+          },
+          {
+            "title": "Form: Add dropdown component ",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-form/pull/10",
+            "created_at": "2026-12-16T16:04:35+00:00",
+            "updated_at": "2026-12-16T20:08:45+00:00",
+            "merged_at": "2026-12-16T20:08:45+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "natalialuzuriaga",
+            "is_new": true
+          },
+          {
+            "title": "\ud83d\udd04 synced file(s) with GSA-SHARE-IT/codejson-schemas",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-form/pull/9",
+            "created_at": "2026-11-06T19:05:42+00:00",
+            "updated_at": "2026-12-16T20:07:34+00:00",
+            "merged_at": "2026-12-16T20:07:34+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "natalialuzuriaga",
+            "is_new": false
+          }
+        ],
+        "commits": [
+          {
+            "message": "Merge pull request #11 from GSA-SHARE-IT/natalialuzuriaga-patch-1\n\nWorkflows: Add environment to deploy job in checks.yml",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-form/commit/68a51862581659c00663c709050d571e5c9765f4",
+            "author": "Natalia Luzuriaga",
+            "created_at": "2026-12-17T18:36:31+00:00"
+          },
+          {
+            "message": "Update checks.yml",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-form/commit/63a706e9d618adee131858c4940e356f05dd22e6",
+            "author": "Natalia Luzuriaga",
+            "created_at": "2026-12-17T12:22:42+00:00"
+          },
+          {
+            "message": "Merge pull request #9 from GSA-SHARE-IT/repo-sync/codejson-schemas/default\n\n\ud83d\udd04 synced file(s) with GSA-SHARE-IT/codejson-schemas",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-form/commit/e68d812f71b7acda01064a68b55f56a3dea310b0",
+            "author": "Natalia Luzuriaga",
+            "created_at": "2026-12-16T20:07:33+00:00"
+          },
+          {
+            "message": "\ud83d\udd04 synced local './schemas/cms/schema.json' with remote './schemas/cms/schema-2.2.0.json'",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-form/commit/ec957d872af6b59b8c3bfbd1dbf06de1912e2e42",
+            "author": "natalialuzuriaga",
+            "created_at": "2026-12-16T15:48:55+00:00"
+          },
+          {
+            "message": "\ud83d\udd04 synced local './schemas/gov/schema.json' with remote './schemas/schema-0.1.0.json'",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-form/commit/41be5bdab8edf38a734e55fcd3a9c00363af431b",
+            "author": "natalialuzuriaga",
+            "created_at": "2026-12-16T15:48:55+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "codejson-index",
+        "url": "https://github.com/GSA-SHARE-IT/codejson-index",
+        "description": "Tool to help federal agencies compile their code.json index files for SHARE IT Act compliance",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "Updating agency-index schema to use v1",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-index/pull/2",
+            "created_at": "2026-12-15T19:15:08+00:00",
+            "updated_at": "2026-12-16T20:17:00+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "sachin-panayil",
+            "is_new": true
+          }
+        ],
+        "commits": [],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "codejson-schemas",
+        "url": "https://github.com/GSA-SHARE-IT/codejson-schemas",
+        "description": "code.json: A metadata standard for federal software projects",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "Add link as schema id",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-schemas/pull/15",
+            "created_at": "2026-12-17T16:02:45+00:00",
+            "updated_at": "2026-12-17T16:42:21+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "natalialuzuriaga",
+            "is_new": true
+          },
+          {
+            "title": "Schema: Update the license enum list",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-schemas/pull/13",
+            "created_at": "2026-11-30T22:30:34+00:00",
+            "updated_at": "2026-12-16T15:48:44+00:00",
+            "merged_at": "2026-12-16T15:48:43+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "natalialuzuriaga",
+            "is_new": false
+          }
+        ],
+        "commits": [
+          {
+            "message": "Merge pull request #13 from GSA-SHARE-IT/DSACMS/license\n\nSchema: Update the license enum list",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-schemas/commit/fb18549acf158fd0d8d2a0ee1673cb5219a6799d",
+            "author": "Natalia Luzuriaga",
+            "created_at": "2026-12-16T15:48:43+00:00"
+          },
+          {
+            "message": "Update schema-2.2.0.json",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-schemas/commit/93bad9b072f53ac20def737cb7cbe9c32aa7f335",
+            "author": "Natalia Luzuriaga",
+            "created_at": "2026-12-16T15:47:46+00:00"
+          },
+          {
+            "message": "Update license description to include SPDX identifiers",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-schemas/commit/50f1ca6a55e0be9e736a8456edda7331362f9eb6",
+            "author": "Natalia Luzuriaga",
+            "created_at": "2026-12-16T15:45:59+00:00"
+          },
+          {
+            "message": "Update schema-0.1.0.json",
+            "url": "https://github.com/GSA-SHARE-IT/codejson-schemas/commit/7ceac2cdf4dd48204b8950e0dd5f127d812b8fc3",
+            "author": "Natalia Luzuriaga",
+            "created_at": "2026-12-16T15:44:46+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": [
+          {
+            "version": "unknown",
+            "date": null,
+            "changes": [
+              {
+                "category": "Added",
+                "items": [
+                  "`identifier` field \u2014 a persistent unique ID used to track an asset across renames/migrations. Added to `properties` (right after `name`) and to `required`.",
+                  "`downloads` property added to `reuseFrequency.properties`, alongside the existing `forks` and `clones`."
+                ]
+              },
+              {
+                "category": "Changed",
+                "items": [
+                  "`$id` updated to `https://gsa-share-it.github.io/code-json-schema.json` (reflecting the repository's move from the `DSACMS` org to `GSA-SHARE-IT`).",
+                  "`permissions.usageType`",
+                  "enum: M-16-21 exemptions are removed from the schema: `exemptByIPRestriction`, `exemptByAgencySystem`, `exemptByAgencyMission`, `exemptByCIO`, and `exemptByPolicyDate`",
+                  "enum: `exemptByDisposableCode`, `exemptByExperimentalCode`, and `exemptByCommercialSoftware` are added, reflecting the SHARE IT Act's exclusions for exploratory/disposable code and commercial/COTS software.",
+                  "`identifier` added to `required`.",
+                  "`AIUseCaseID`, `SBOM`, `date`, `description`, `laborHours`, `languages`, `tags`, and `vcs` removed from `required` (now optional)."
+                ]
+              },
+              {
+                "category": "Added",
+                "items": [
+                  "`feedbackMechanism` (singular)",
+                  "`version`, `homepageURL`, `downloadURL`, `disclaimerURL`, `disclaimerText`, `relatedCode`, `reusedCode`, `partners` added as optional fields, taken from original [M-16-21 code.json schema](https://github.com/GSA/code-gov-data/tree/master/schemas)",
+                  "`AIUseCaseID` added for assisting with agency collection of their AI Use Case Inventory as part of M-25-21 compliance",
+                  "`SBOM` added to include software's SBOM in metadata as part of EO 14028"
+                ]
+              },
+              {
+                "category": "Removed",
+                "items": [
+                  "`categories`, `feedbackMechanisms` (plural, replaced by singular `feedbackMechanism`), `localisation`, `longDescription`, `platforms`, `softwareType` \u2014 these agency-extension-style fields were dropped from the generic gov-wide schema."
+                ]
+              },
+              {
+                "category": "Changed",
+                "items": [
+                  "Migrated `$schema` dialect from `draft-04` to `2020-12` and introduced a formal `$id` (`https://dsacms.github.io/code-json-schema.json`).",
+                  "Corrected the same structural bug present in `gov-schema-1.0.0.json`, where all field definitions were incorrectly nested one level too deep under a top-level `items` key instead of directly under `properties`.",
+                  "`permissions.usageType` changed from a single `string` value to an `array` of strings, allowing multiple exemption reasons to be declared simultaneously.",
+                  "Expanded and refined the exemption enum taxonomy: the old `exemptByLaw` was split into `exemptByNationalSecurity`, `exemptByNationalIntelligence`, `exemptByFOIA`, `exemptByEAR`, `exemptByITAR`, `exemptByTSA`, and `exemptByClassifiedInformation`; the old `exemptByNationalSecurity` (covering national security, confidentiality, _and_ individual privacy risk) was split so privacy risk became its own value, `exemptByPrivacyRisk`; `exemptByIPRestriction` was also added.",
+                  "`organization`: removed the CMS-specific enum restriction (`Centers for Medicare & Medicaid Services`) and generalized it to a free-text string with an example (`'18F'` or `'Navy'`) suitable for any agency.",
+                  "Top-level `additionalProperties` changed from `false` to `true`, allowing agencies to extend the schema with their own custom fields.",
+                  "`AIUseCaseID`, `SBOM`, and `feedbackMechanism` added to `required`; `categories`, `feedbackMechanisms`, `localisation`, `longDescription`, `platforms`, and `softwareType` removed from `required` (dropped entirely, see Removed above).",
+                  "Field definitions are nested one level too deep under `properties.items` instead of directly under `properties` (the same structural bug present in the CMS schema's `schema-0.0.0.json`).",
+                  "`permissions.usageType` is a single `string` value (not an array), so only one exemption reason could be declared per release, with a smaller 8-value exemption enum (`openSource`, `governmentWideReuse`, `exemptByLaw`, `exemptByNationalSecurity`, `exemptByAgencySystem`, `exemptByAgencyMission`, `exemptByCIO`, `exemptByPolicyDate`).",
+                  "`organization` was restricted to a CMS-only enum value (`Centers for Medicare & Medicaid Services`), despite this being the generic, agency-agnostic schema."
+                ]
+              }
+            ]
+          },
+          {
+            "version": "2.2.0",
+            "date": null,
+            "changes": [
+              {
+                "category": "Added",
+                "items": [
+                  "`identifier` field \u2014 a persistent unique ID used to track an asset across renames/migrations. Added to `properties` (right after `name`) and to `required`.",
+                  "`downloads` property added to `reuseFrequency.properties`, alongside the existing `forks` and `clones`."
+                ]
+              },
+              {
+                "category": "Changed",
+                "items": [
+                  "`permissions.usageType`",
+                  "enum: M-16-21 exemptions are removed from the schema: `exemptByIPRestriction`, `exemptByAgencySystem`, `exemptByAgencyMission`, `exemptByCIO`, and `exemptByPolicyDate`",
+                  "enum: `exemptByDisposableCode`, `exemptByExperimentalCode`, and `exemptByCommercialSoftware` are added, reflecting the SHARE IT Act's exclusions for exploratory/disposable code and commercial/COTS software.",
+                  "Updated the `usageType` description text to define and renumber all 13 enum values to match.",
+                  "Reworded the `reuseFrequency` description for clarity: _\"Measures frequency of code reuse in various forms such as forks and clones for repositories, and downloads for packaged and distributed software.\"_"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "site",
+        "url": "https://github.com/GSA-SHARE-IT/site",
+        "description": "Guide to the SHARE IT Act helping federal agencies comply with source code sharing requirements",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "\ud83d\udd04 synced file(s) with GSA-SHARE-IT/codejson-schemas",
+            "url": "https://github.com/GSA-SHARE-IT/site/pull/23",
+            "created_at": "2026-12-16T15:49:02+00:00",
+            "updated_at": "2026-12-16T20:31:30+00:00",
+            "merged_at": "2026-12-16T20:31:29+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "natalialuzuriaga",
+            "is_new": true
+          }
+        ],
+        "commits": [
+          {
+            "message": "Merge pull request #23 from GSA-SHARE-IT/repo-sync/codejson-schemas/default\n\n\ud83d\udd04 synced file(s) with GSA-SHARE-IT/codejson-schemas",
+            "url": "https://github.com/GSA-SHARE-IT/site/commit/893f20fd140afa4a71f08c0648d98a7dcf83752d",
+            "author": "Natalia Luzuriaga",
+            "created_at": "2026-12-16T20:31:29+00:00"
+          },
+          {
+            "message": "\ud83d\udd04 synced local 'content/schema/index.md' with remote 'docs/metadata.md'",
+            "url": "https://github.com/GSA-SHARE-IT/site/commit/b2df8a03af0f6b9bd85c715bc16c9f6d9cab731d",
+            "author": "natalialuzuriaga",
+            "created_at": "2026-12-16T15:48:59+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "govcode-index",
+        "url": "https://github.com/GSA-SHARE-IT/govcode-index",
+        "description": "Dataset for the Federal Software Inventory",
+        "archived": false,
+        "issues": [],
+        "pulls": [],
+        "commits": [
+          {
+            "message": "chore: update flattened gov-code CSV dataset",
+            "url": "https://github.com/GSA-SHARE-IT/govcode-index/commit/a73ff3f60cefbf81f64b48e162ab16a079f3067d",
+            "author": "github-actions[bot]",
+            "created_at": "2026-12-14T10:34:05+00:00"
+          },
+          {
+            "message": "chore: update consolidated gov-code dataset",
+            "url": "https://github.com/GSA-SHARE-IT/govcode-index/commit/e5b96072557c3f8e2f3793ee9ce532f9e62df2de",
+            "author": "github-actions[bot]",
+            "created_at": "2026-12-14T10:34:02+00:00"
+          },
+          {
+            "message": "chore: update agency indexes",
+            "url": "https://github.com/GSA-SHARE-IT/govcode-index/commit/ce5cfab7ece3d4143e30fd2f6689a410a994161d",
+            "author": "github-actions[bot]",
+            "created_at": "2026-12-14T09:37:52+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      }
+    ],
+    "period": {
+      "start": "2026-12-11",
+      "end": "2026-12-18"
+    },
+    "generated_at": "2026-12-18T04:19:25.558457+00:00",
+    "total_repo_count": 11
+  },
+  "CMS-Enterprise": {
+    "repos": [
+      {
+        "name": "easi-app",
+        "url": "https://github.com/CMS-Enterprise/easi-app",
+        "description": "EASi App",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "[NOREF] Handle linked CEDAR systems that CEDAR no longer returns",
+            "url": "https://github.com/CMS-Enterprise/easi-app/pull/3615",
+            "created_at": "2026-12-17T16:42:30+00:00",
+            "updated_at": "2026-12-17T21:14:48+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "Peyton232",
+            "is_new": true
+          },
+          {
+            "title": "build(deps): bump the other group across 1 directory with 16 updates",
+            "url": "https://github.com/CMS-Enterprise/easi-app/pull/3614",
+            "created_at": "2026-12-07T16:00:12+00:00",
+            "updated_at": "2026-12-14T16:00:48+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "dependabot[bot]",
+            "is_new": false
+          },
+          {
+            "title": "build(deps): bump aws-actions/configure-aws-credentials from 6.3.1 to 6.3.2 in the other group across 1 directory",
+            "url": "https://github.com/CMS-Enterprise/easi-app/pull/3613",
+            "created_at": "2026-12-07T15:54:55+00:00",
+            "updated_at": "2026-12-14T15:52:59+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "dependabot[bot]",
+            "is_new": false
+          }
+        ],
+        "commits": [],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "mint-app",
+        "url": "https://github.com/CMS-Enterprise/mint-app",
+        "description": "MINT App",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "[MINT-3991] filter object",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2733",
+            "created_at": "2026-12-17T22:23:54+00:00",
+            "updated_at": "2026-12-17T22:36:06+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "samoddball",
+            "is_new": true
+          },
+          {
+            "title": "Feature/mint 4018 assessment survey pg 3 v1",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2732",
+            "created_at": "2026-12-17T21:00:13+00:00",
+            "updated_at": "2026-12-17T21:00:13+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "Peyton232",
+            "is_new": true
+          },
+          {
+            "title": "[MINT-3855] Auto-link URLs and emails in read-only free text",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2731",
+            "created_at": "2026-12-17T16:48:46+00:00",
+            "updated_at": "2026-12-17T16:55:18+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "ferni-ob",
+            "is_new": true
+          },
+          {
+            "title": "[MINT-4009] Report Page New Layout",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2730",
+            "created_at": "2026-12-16T19:51:43+00:00",
+            "updated_at": "2026-12-17T18:15:51+00:00",
+            "merged_at": "2026-12-17T18:15:48+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "yiranli624",
+            "is_new": true
+          },
+          {
+            "title": "Build(deps-dev): bump vite from 6.4.5 to 6.4.6",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2729",
+            "created_at": "2026-12-16T18:29:06+00:00",
+            "updated_at": "2026-12-16T18:46:55+00:00",
+            "merged_at": "2026-12-16T18:46:52+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Build(deps-dev): bump glob from 15.0.3 to 15.0.5",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2728",
+            "created_at": "2026-12-16T18:28:54+00:00",
+            "updated_at": "2026-12-16T18:48:15+00:00",
+            "merged_at": "2026-12-16T18:48:13+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "[MINT-4008] Cypress test for review RREG",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2727",
+            "created_at": "2026-12-16T18:21:31+00:00",
+            "updated_at": "2026-12-17T18:17:17+00:00",
+            "merged_at": "2026-12-17T18:17:15+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "yiranli624",
+            "is_new": true
+          },
+          {
+            "title": "[MINT-4022] Common waivers by survey question field",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2726",
+            "created_at": "2026-12-16T17:23:30+00:00",
+            "updated_at": "2026-12-17T20:59:21+00:00",
+            "merged_at": "2026-12-17T20:59:19+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "Peyton232",
+            "is_new": true
+          },
+          {
+            "title": "[MINT-4021] Waiver survey example fields to other",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2725",
+            "created_at": "2026-12-16T15:10:15+00:00",
+            "updated_at": "2026-12-17T19:36:03+00:00",
+            "merged_at": "2026-12-17T19:36:01+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "Peyton232",
+            "is_new": true
+          },
+          {
+            "title": "Build(deps): bump semver from 5.7.2 to 5.7.3",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2724",
+            "created_at": "2026-12-16T04:46:20+00:00",
+            "updated_at": "2026-12-16T18:27:23+00:00",
+            "merged_at": "2026-12-16T18:27:21+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Build(deps-dev): bump glob from 15.0.2 to 15.0.3",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2723",
+            "created_at": "2026-12-16T01:31:22+00:00",
+            "updated_at": "2026-12-16T18:27:24+00:00",
+            "merged_at": "2026-12-16T18:27:22+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "[MINT-3980] Unit and Cypress tests for 4i/ACO-OS questionnaire task card",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2722",
+            "created_at": "2026-12-15T15:55:45+00:00",
+            "updated_at": "2026-12-15T18:24:07+00:00",
+            "merged_at": "2026-12-15T18:24:05+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "garyjzhao",
+            "is_new": true
+          },
+          {
+            "title": "[MINT-3977] Add 4i/ACO-OS questionnaire task card",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2721",
+            "created_at": "2026-12-15T02:14:27+00:00",
+            "updated_at": "2026-12-15T16:46:52+00:00",
+            "merged_at": "2026-12-15T16:46:48+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "garyjzhao",
+            "is_new": true
+          },
+          {
+            "title": "[MINT-4007] Review RREG Task Card",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2720",
+            "created_at": "2026-12-14T21:05:41+00:00",
+            "updated_at": "2026-12-16T18:13:09+00:00",
+            "merged_at": "2026-12-16T18:13:07+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "yiranli624",
+            "is_new": true
+          },
+          {
+            "title": "Build(deps): bump the other group across 1 directory with 14 updates",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2719",
+            "created_at": "2026-12-14T01:30:09+00:00",
+            "updated_at": "2026-12-14T19:37:43+00:00",
+            "merged_at": "2026-12-14T19:37:41+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "[MINT-3959] Review RREG Task",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2718",
+            "created_at": "2026-12-11T21:31:16+00:00",
+            "updated_at": "2026-12-17T19:37:22+00:00",
+            "merged_at": "2026-12-17T19:37:20+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "yiranli624",
+            "is_new": true
+          },
+          {
+            "title": "[MINT-4004][MINT-4005][MINT-4006] Review RREG Backend Work",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2717",
+            "created_at": "2026-12-11T16:24:38+00:00",
+            "updated_at": "2026-12-11T20:22:25+00:00",
+            "merged_at": "2026-12-11T20:22:22+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "yiranli624",
+            "is_new": true
+          },
+          {
+            "title": "[MINT-3974][MINT-3975][MINT-3976] Backend Work for 4i/ACO-OS Questionnaire Task ",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2716",
+            "created_at": "2026-12-10T19:50:40+00:00",
+            "updated_at": "2026-12-14T16:02:40+00:00",
+            "merged_at": "2026-12-14T16:02:37+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "garyjzhao",
+            "is_new": false
+          },
+          {
+            "title": "[MINT-3956] Start/finalize your 4i/ACO-OS Questionnaire Task -- Feature Branch",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2715",
+            "created_at": "2026-12-10T17:56:38+00:00",
+            "updated_at": "2026-12-17T20:35:47+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "garyjzhao",
+            "is_new": false
+          },
+          {
+            "title": "[MINT-3690] Keep read view sidenav and POC sticky below filter banner",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2714",
+            "created_at": "2026-12-10T16:56:49+00:00",
+            "updated_at": "2026-12-16T17:09:21+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "ferni-ob",
+            "is_new": false
+          },
+          {
+            "title": "[MINT-3681] Sentence case cleanup across UI copy",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2713",
+            "created_at": "2026-12-10T14:53:28+00:00",
+            "updated_at": "2026-12-17T18:40:49+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "ferni-ob",
+            "is_new": false
+          },
+          {
+            "title": "Build(deps-dev): bump glob from 15.0.1 to 15.0.2",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2709",
+            "created_at": "2026-12-07T16:00:44+00:00",
+            "updated_at": "2026-12-14T16:13:29+00:00",
+            "merged_at": "2026-12-14T16:13:27+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": false
+          },
+          {
+            "title": "Build(deps): bump the other group across 1 directory with 10 updates",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2707",
+            "created_at": "2026-12-07T01:31:58+00:00",
+            "updated_at": "2026-12-14T01:22:29+00:00",
+            "merged_at": null,
+            "state": "closed",
+            "merged": false,
+            "author": "dependabot[bot]",
+            "is_new": false
+          },
+          {
+            "title": "Build(deps): bump aws-actions/configure-aws-credentials from 6.3.1 to 6.3.2 in the other group across 1 directory",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2706",
+            "created_at": "2026-12-07T01:24:03+00:00",
+            "updated_at": "2026-12-14T19:49:09+00:00",
+            "merged_at": "2026-12-14T19:49:07+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": false
+          },
+          {
+            "title": "[FEATURE/MINT-3951] CTAT Dashboard 3.1",
+            "url": "https://github.com/CMS-Enterprise/mint-app/pull/2673",
+            "created_at": "2026-11-20T20:43:59+00:00",
+            "updated_at": "2026-12-17T18:15:50+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "samoddball",
+            "is_new": false
+          }
+        ],
+        "commits": [
+          {
+            "message": "[MINT-3959] Review RREG Task (#2718)\n\n* [MINT-4004][MINT-4005][MINT-4006] Review RREG Backend Work (#2717)\n\n* [MINT-4007] Review RREG Task Card (#2720)\n\n[Add review RREG task text]\n\n* [Remove unneeded strings]\n\n* [MINT-4008] Cypress test for review RREG (#2727)\n\n[Add cypress test for review RREG task]",
+            "url": "https://github.com/CMS-Enterprise/mint-app/commit/2df7d7d40ed4fa9a92df2a9dad8cba4ff556b4fe",
+            "author": "Elle Li",
+            "created_at": "2026-12-17T19:31:46+00:00"
+          },
+          {
+            "message": "Build(deps-dev): bump glob from 15.0.3 to 15.0.5 (#2728)\n\nBumps [glob](https://github.com/isaacs/node-glob) from 15.0.3 to 15.0.5.\n- [Release notes](https://github.com/isaacs/node-glob/releases)\n- [Changelog](https://github.com/isaacs/node-glob/blob/main/changelog.md)\n- [Commits](https://github.com/isaacs/node-glob/compare/v15.0.3...v15.0.5)\n\n---\nupdated-dependencies:\n- dependency-name: glob\n  dependency-version: 15.0.5\n  dependency-type: direct:development\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/mint-app/commit/521acae4e706bb02912a5d08262d7fd157489470",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-16T18:43:02+00:00"
+          },
+          {
+            "message": "Build(deps-dev): bump vite from 6.4.5 to 6.4.6 (#2729)\n\nBumps [vite](https://github.com/vitejs/vite/tree/HEAD/packages/vite) from 6.4.5 to 6.4.6.\n- [Release notes](https://github.com/vitejs/vite/releases)\n- [Changelog](https://github.com/vitejs/vite/blob/v6.4.6/packages/vite/CHANGELOG.md)\n- [Commits](https://github.com/vitejs/vite/commits/v6.4.6/packages/vite)\n\n---\nupdated-dependencies:\n- dependency-name: vite\n  dependency-version: 6.4.6\n  dependency-type: direct:development\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/mint-app/commit/1ac8c8c9d8905e76ff1ad3e50a2903de8d60b29a",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-16T18:41:54+00:00"
+          },
+          {
+            "message": "Build(deps-dev): bump glob from 15.0.2 to 15.0.3 (#2723)\n\nBumps [glob](https://github.com/isaacs/node-glob) from 15.0.2 to 15.0.3.\n- [Release notes](https://github.com/isaacs/node-glob/releases)\n- [Changelog](https://github.com/isaacs/node-glob/blob/main/changelog.md)\n- [Commits](https://github.com/isaacs/node-glob/compare/v15.0.2...v15.0.3)\n\n---\nupdated-dependencies:\n- dependency-name: glob\n  dependency-version: 15.0.3\n  dependency-type: direct:development\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/mint-app/commit/6b052a5d309359a6028e3ecf976791e68dd11a2d",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-16T18:22:32+00:00"
+          },
+          {
+            "message": "Build(deps): bump semver from 5.7.2 to 5.7.3 (#2724)\n\nBumps [semver](https://github.com/npm/node-semver) from 5.7.2 to 5.7.3.\n- [Release notes](https://github.com/npm/node-semver/releases)\n- [Changelog](https://github.com/npm/node-semver/blob/v5.7.3/CHANGELOG.md)\n- [Commits](https://github.com/npm/node-semver/compare/v5.7.2...v5.7.3)\n\n---\nupdated-dependencies:\n- dependency-name: semver\n  dependency-version: 5.7.3\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/mint-app/commit/1fe4364208723447457679776671ab979234f596",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-16T18:22:13+00:00"
+          },
+          {
+            "message": "Build(deps): bump aws-actions/configure-aws-credentials from 6.3.1 to 6.3.2 in the other group across 1 directory (#2706)\n\nBuild(deps): bump aws-actions/configure-aws-credentials\n\nBumps the other group with 1 update in the / directory: [aws-actions/configure-aws-credentials](https://github.com/aws-actions/configure-aws-credentials).\n\n\nUpdates `aws-actions/configure-aws-credentials` from 6.3.1 to 6.3.2\n- [Release notes](https://github.com/aws-actions/configure-aws-credentials/releases)\n- [Changelog](https://github.com/aws-actions/configure-aws-credentials/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/aws-actions/configure-aws-credentials/compare/v6.3.1...v6.3.2)\n\n---\nupdated-dependencies:\n- dependency-name: aws-actions/configure-aws-credentials\n  dependency-version: 6.3.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: other\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Peyton T <peyton.thibodeaux@oddball.io>",
+            "url": "https://github.com/CMS-Enterprise/mint-app/commit/4db20efd53d0a1ae72a23d2a66d8a45a2e8ffb15",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-14T19:43:55+00:00"
+          },
+          {
+            "message": "Build(deps): bump the other group across 1 directory with 14 updates (#2719)\n\nBumps the other group with 14 updates in the / directory:\n\n| Package | From | To |\n| --- | --- | --- |\n| [github.com/aws/aws-sdk-go-v2](https://github.com/aws/aws-sdk-go-v2) | `1.48.0` | `1.49.1` |\n| [github.com/aws/aws-sdk-go-v2/config](https://github.com/aws/aws-sdk-go-v2) | `1.33.21` | `1.33.30` |\n| [github.com/aws/aws-sdk-go-v2/credentials](https://github.com/aws/aws-sdk-go-v2) | `1.21.3` | `1.21.11` |\n| [github.com/aws/aws-sdk-go-v2/feature/rds/auth](https://github.com/aws/aws-sdk-go-v2) | `1.7.12` | `1.7.16` |\n| [github.com/aws/aws-sdk-go-v2/service/lambda](https://github.com/aws/aws-sdk-go-v2) | `1.118.0` | `1.120.1` |\n| [github.com/aws/aws-sdk-go-v2/service/s3](https://github.com/aws/aws-sdk-go-v2) | `1.116.0` | `1.118.1` |\n| [github.com/aws/smithy-go](https://github.com/aws/smithy-go) | `1.28.9` | `1.29.0` |\n| [github.com/charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) | `1.3.10` | `1.3.11` |\n| [github.com/charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) | `1.1.0` | `1.1.1` |\n| [github.com/coder/websocket](https://github.com/coder/websocket) | `1.8.15` | `1.8.16` |\n| [github.com/parquet-go/parquet-go](https://github.com/parquet-go/parquet-go) | `0.32.1` | `0.33.1` |\n| [golang.org/x/net](https://github.com/golang/net) | `0.63.0` | `0.65.0` |\n| [golang.org/x/term](https://github.com/golang/term) | `0.48.0` | `0.49.0` |\n| [golang.org/x/text](https://github.com/golang/text) | `0.44.0` | `0.45.0` |\n\n\n\nUpdates `github.com/aws/aws-sdk-go-v2` from 1.48.0 to 1.49.1\n- [Release notes](https://github.com/aws/aws-sdk-go-v2/releases)\n- [Commits](https://github.com/aws/aws-sdk-go-v2/compare/v1.48.0...v1.49.1)\n\nUpdates `github.com/aws/aws-sdk-go-v2/config` from 1.33.21 to 1.33.30\n- [Release notes](https://github.com/aws/aws-sdk-go-v2/releases)\n- [Commits](https://github.com/aws/aws-sdk-go-v2/compare/config/v1.33.21...config/v1.33.30)\n\nUpdates `github.com/aws/aws-sdk-go-v2/credentials` from 1.21.3 to 1.21.11\n- [Release notes](https://github.com/aws/aws-sdk-go-v2/releases)\n- [Commits](https://github.com/aws/aws-sdk-go-v2/compare/service/m2/v1.21.3...credentials/v1.21.11)\n\nUpdates `github.com/aws/aws-sdk-go-v2/feature/rds/auth` from 1.7.12 to 1.7.16\n- [Release notes](https://github.com/aws/aws-sdk-go-v2/releases)\n- [Commits](https://github.com/aws/aws-sdk-go-v2/compare/service/account/v1.7.12...service/eksauth/v1.7.16)\n\nUpdates `github.com/aws/aws-sdk-go-v2/service/lambda` from 1.118.0 to 1.120.1\n- [Release notes](https://github.com/aws/aws-sdk-go-v2/releases)\n- [Commits](https://github.com/aws/aws-sdk-go-v2/compare/service/s3/v1.118.0...service/rds/v1.120.1)\n\nUpdates `github.com/aws/aws-sdk-go-v2/service/s3` from 1.116.0 to 1.118.1\n- [Release notes](https://github.com/aws/aws-sdk-go-v2/releases)\n- [Commits](https://github.com/aws/aws-sdk-go-v2/compare/service/s3/v1.116.0...service/s3/v1.118.1)\n\nUpdates `github.com/aws/smithy-go` from 1.28.9 to 1.29.0\n- [Release notes](https://github.com/aws/smithy-go/releases)\n- [Changelog](https://github.com/aws/smithy-go/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/aws/smithy-go/compare/v1.28.9...v1.29.0)\n\nUpdates `github.com/charmbracelet/bubbletea` from 1.3.10 to 1.3.11\n- [Release notes](https://github.com/charmbracelet/bubbletea/releases)\n- [Commits](https://github.com/charmbracelet/bubbletea/compare/v1.3.10...v1.3.11)\n\nUpdates `github.com/charmbracelet/lipgloss` from 1.1.0 to 1.1.1\n- [Release notes](https://github.com/charmbracelet/lipgloss/releases)\n- [Commits](https://github.com/charmbracelet/lipgloss/compare/v1.1.0...v1.1.1)\n\nUpdates `github.com/coder/websocket` from 1.8.15 to 1.8.16\n- [Release notes](https://github.com/coder/websocket/releases)\n- [Commits](https://github.com/coder/websocket/compare/v1.8.15...v1.8.16)\n\nUpdates `github.com/parquet-go/parquet-go` from 0.32.1 to 0.33.1\n- [Release notes](https://github.com/parquet-go/parquet-go/releases)\n- [Changelog](https://github.com/parquet-go/parquet-go/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/parquet-go/parquet-go/compare/v0.32.1...v0.33.1)\n\nUpdates `golang.org/x/net` from 0.63.0 to 0.65.0\n- [Commits](https://github.com/golang/net/compare/v0.63.0...v0.65.0)\n\nUpdates `golang.org/x/term` from 0.48.0 to 0.49.0\n- [Commits](https://github.com/golang/term/compare/v0.48.0...v0.49.0)\n\nUpdates `golang.org/x/text` from 0.44.0 to 0.45.0\n- [Release notes](https://github.com/golang/text/releases)\n- [Commits](https://github.com/golang/text/compare/v0.44.0...v0.45.0)\n\n---\nupdated-dependencies:\n- dependency-name: github.com/aws/aws-sdk-go-v2\n  dependency-version: 1.49.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: other\n- dependency-name: github.com/aws/aws-sdk-go-v2/config\n  dependency-version: 1.33.30\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: other\n- dependency-name: github.com/aws/aws-sdk-go-v2/credentials\n  dependency-version: 1.21.11\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: other\n- dependency-name: github.com/aws/aws-sdk-go-v2/feature/rds/auth\n  dependency-version: 1.7.16\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: other\n- dependency-name: github.com/aws/aws-sdk-go-v2/service/lambda\n  dependency-version: 1.120.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: other\n- dependency-name: github.com/aws/aws-sdk-go-v2/service/s3\n  dependency-version: 1.118.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: other\n- dependency-name: github.com/aws/smithy-go\n  dependency-version: 1.29.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: other\n- dependency-name: github.com/charmbracelet/bubbletea\n  dependency-version: 1.3.11\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: other\n- dependency-name: github.com/charmbracelet/lipgloss\n  dependency-version: 1.1.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: other\n- dependency-name: github.com/coder/websocket\n  dependency-version: 1.8.16\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: other\n- dependency-name: github.com/parquet-go/parquet-go\n  dependency-version: 0.33.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: other\n- dependency-name: golang.org/x/net\n  dependency-version: 0.65.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: other\n- dependency-name: golang.org/x/term\n  dependency-version: 0.49.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: other\n- dependency-name: golang.org/x/text\n  dependency-version: 0.45.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: other\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/mint-app/commit/11d9be2bc6f390a639e883c2f2af1fedd2f379e7",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-14T19:32:30+00:00"
+          },
+          {
+            "message": "Build(deps-dev): bump glob from 15.0.1 to 15.0.2 (#2709)\n\nBumps [glob](https://github.com/isaacs/node-glob) from 15.0.1 to 15.0.2.\n- [Release notes](https://github.com/isaacs/node-glob/releases)\n- [Changelog](https://github.com/isaacs/node-glob/blob/main/changelog.md)\n- [Commits](https://github.com/isaacs/node-glob/compare/v15.0.1...v15.0.2)\n\n---\nupdated-dependencies:\n- dependency-name: glob\n  dependency-version: 15.0.2\n  dependency-type: direct:development\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/mint-app/commit/6cc83fca58e549176907a5cc10553e82c426d27d",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-14T16:08:04+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [
+          "graphql",
+          "serverless"
+        ],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "batcave-tf-cluster",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-cluster",
+        "description": "batCAVE EKS cluster Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-buckets",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-buckets",
+        "description": "batCAVE S3 bucket Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-karpenter",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-karpenter",
+        "description": "batCAVE Karpenter Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-kms",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-kms",
+        "description": "batCAVE KMS Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-postgresql",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-postgresql",
+        "description": "batCAVE PostgreSQL Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-vpc",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-vpc",
+        "description": "batCAVE VPC Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-autoscaler",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-autoscaler",
+        "description": "batCAVE autoscaler Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-route53",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-route53",
+        "description": "batCAVE Route53 Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-serverless",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-serverless",
+        "description": "batCAVE Serverless Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "easi-shared",
+        "url": "https://github.com/CMS-Enterprise/easi-shared",
+        "description": null,
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "[EASI-5068] Fail the ClamAV update Lambda when freshclam fails, and clean up superseded definitions",
+            "url": "https://github.com/CMS-Enterprise/easi-shared/pull/46",
+            "created_at": "2026-12-09T16:19:17+00:00",
+            "updated_at": "2026-12-17T19:46:35+00:00",
+            "merged_at": "2026-12-17T19:46:33+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "Peyton232",
+            "is_new": false
+          }
+        ],
+        "commits": [
+          {
+            "message": "[EASI-5068] Fail the ClamAV update Lambda when freshclam fails, and clean up superseded definitions (#46)\n\n* [EASI-5068] Fail the ClamAV update Lambda when freshclam fails, and delete superseded definitions from S3\n\n- update_defs_from_freshclam raises on any freshclam exit code other than 0 or 1,\n  and lambda_handler re-raises, so failures show up as Lambda errors instead of\n  a logged 500 while the old definitions are re-uploaded.\n- upload_defs_to_s3 deletes a database's .cvd/.cld from S3 once freshclam has\n  replaced it locally with the other extension, so the scan function no longer\n  loads both. Deletes are best effort and need s3:DeleteObject.\n\n* [EASI-5068] Retry definition downloads when a file is deleted mid-scan, and keep cleanup best effort\n\n- download_virus_definitions re-lists and retries (up to 3 attempts) when a\n  listed definition file is gone by the time it's downloaded, which can happen\n  if the update function deletes a superseded file during a scan. The\n  replacement is always uploaded before the delete, so the re-list finds it.\n- upload_defs_to_s3 catches any failure in the cleanup pass, including\n  listing the bucket, so it can't fail an update that already uploaded.\n\n* [EASI-5068] Keep the newer definition when updates overlap, and drop superseded cached definitions in warm scans\n\n- delete_superseded_defs_from_s3 only deletes a .cvd/.cld when it is older in S3\n  than its replacement, so two overlapping updates (one publishing main.cld, the\n  other main.cvd) can't delete each other's files.\n- The scan function removes a cached .cvd/.cld that S3 no longer has once the\n  same database with the other extension has been downloaded, including when\n  nothing needs downloading.\n- Stop tracking __pycache__ files.\n\n* [EASI-5068] Document that the update function must run with reserved concurrency 1\n\nThe S3 listing and the superseded-definition deletes aren't atomic, so\noverlapping update runs could delete each other's uploads. The infra modules\nserialize the function with reserved_concurrent_executions = 1.\n\n* [EASI-5068] Use one paginated, top-level definitions listing for scans and cleanup\n\nlist_s3_defs made a single unpaginated list_objects_v2 call and kept any\n.cvd/.cld under the prefix, so a nested key like old/daily.cvd could replace\nthe real daily.cvd entry. delete_superseded_defs_from_s3 paginated and kept\nonly files directly under the prefix. Make list_s3_defs paginate and keep only\ntop-level definition files, and have the cleanup reuse it so both functions\nuse the same rules.\n\nRename _is_not_found to is_not_found to match the module's other helpers.",
+            "url": "https://github.com/CMS-Enterprise/easi-shared/commit/0002e9a21b4dbfda8c111a024d4eb0b0c432a263",
+            "author": "Peyton T",
+            "created_at": "2026-12-17T19:46:32+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "batcave-tf-mysql",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-mysql",
+        "description": "batCAVE MySQL Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-configmap",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-configmap",
+        "description": "batCAVE Configmap Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-misc-modules",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-misc-modules",
+        "description": "IAC scripts that will help manage batCAVE landing zone resources.",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-efs",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-efs",
+        "description": "batCAVE EFS Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-irsa",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-irsa",
+        "description": "batCAVE IRSA Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-gatus",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-gatus",
+        "description": "batCAVE Gatus Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "cms-ars-5.0-crunchy-data-postgresql-stig-overlay",
+        "url": "https://github.com/CMS-Enterprise/cms-ars-5.0-crunchy-data-postgresql-stig-overlay",
+        "description": "This is your first repository",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "cms-ars-5.0-aws-rds-crunchy-data-postgresql-stig-overlay",
+        "url": "https://github.com/CMS-Enterprise/cms-ars-5.0-aws-rds-crunchy-data-postgresql-stig-overlay",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "cms-ars-5.0-eks-cis-node-overlay",
+        "url": "https://github.com/CMS-Enterprise/cms-ars-5.0-eks-cis-node-overlay",
+        "description": "This is your first repository",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "cms-ars-5.0-eks-cis-cluster-overlay",
+        "url": "https://github.com/CMS-Enterprise/cms-ars-5.0-eks-cis-cluster-overlay",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "cms-ars-5.0-k8s-node-stig-overlay",
+        "url": "https://github.com/CMS-Enterprise/cms-ars-5.0-k8s-node-stig-overlay",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "cms-ars-5.0-k8s-cluster-stig-overlay",
+        "url": "https://github.com/CMS-Enterprise/cms-ars-5.0-k8s-cluster-stig-overlay",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "cms-ars-5.0-oracle-19c-cis-overlay",
+        "url": "https://github.com/CMS-Enterprise/cms-ars-5.0-oracle-19c-cis-overlay",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "cms-ars-5.0-aws-rds-oracle-19c-cis-overlay",
+        "url": "https://github.com/CMS-Enterprise/cms-ars-5.0-aws-rds-oracle-19c-cis-overlay",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "cms-ars-5.0-oracle-mysql-8-stig-overlay",
+        "url": "https://github.com/CMS-Enterprise/cms-ars-5.0-oracle-mysql-8-stig-overlay",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "sbom-harbor",
+        "url": "https://github.com/CMS-Enterprise/sbom-harbor",
+        "description": "Repository for the SBOM Harbor.",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "ztmf",
+        "url": "https://github.com/CMS-Enterprise/ztmf",
+        "description": "Zero Trust Maturity scoring tool",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "feat(zt-decoder-ring#748): start ZTMF, ZTMF UI and decoder ring with one command",
+            "url": "https://github.com/CMS-Enterprise/ztmf/pull/671",
+            "created_at": "2026-12-14T18:03:44+00:00",
+            "updated_at": "2026-12-14T19:20:57+00:00",
+            "merged_at": "2026-12-14T19:20:55+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "tarratsco",
+            "is_new": true
+          },
+          {
+            "title": "chore(demo): preview environment for a demo (do not merge)",
+            "url": "https://github.com/CMS-Enterprise/ztmf/pull/670",
+            "created_at": "2026-12-14T15:51:21+00:00",
+            "updated_at": "2026-12-14T16:03:52+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "tarratsco",
+            "is_new": true
+          },
+          {
+            "title": "chore(ci): bump hoverkraft-tech/compose-action from 3.2.2 to 3.2.3 in the github-actions group",
+            "url": "https://github.com/CMS-Enterprise/ztmf/pull/669",
+            "created_at": "2026-12-14T15:06:34+00:00",
+            "updated_at": "2026-12-14T15:06:35+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "chore(ztmf#662): move the Falcon container sensor to 8.13.0-8303",
+            "url": "https://github.com/CMS-Enterprise/ztmf/pull/668",
+            "created_at": "2026-12-09T21:00:34+00:00",
+            "updated_at": "2026-12-14T18:05:00+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "danielbowne",
+            "is_new": false
+          },
+          {
+            "title": "fix(ztmf#659): let WAF reach the Cognito side of the pool association",
+            "url": "https://github.com/CMS-Enterprise/ztmf/pull/667",
+            "created_at": "2026-12-08T20:31:26+00:00",
+            "updated_at": "2026-12-16T07:27:17+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "voidspooks",
+            "is_new": false
+          },
+          {
+            "title": "feat(misc#446): show Decoder Ring controls on ZTMF questions",
+            "url": "https://github.com/CMS-Enterprise/ztmf/pull/664",
+            "created_at": "2026-12-07T17:32:36+00:00",
+            "updated_at": "2026-12-15T16:16:54+00:00",
+            "merged_at": "2026-12-15T16:16:51+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "costacalvin",
+            "is_new": false
+          }
+        ],
+        "commits": [
+          {
+            "message": "feat(misc#446): show Decoder Ring controls on ZTMF questions (#664)\n\nPart of CMS-Enterprise/ztmf-misc#512. Refs CMS-Enterprise/ztmf-misc#508\nand CMS-Enterprise/ztmf-misc#509. Deploy approach proposed in\nCMS-Enterprise/ztmf-misc#480.\n\n## What\nZTMF questions list the CMS ARS controls Decoder Ring maps to them, and\nPillar Scores can export a system's controls.\n\n- **Migration 0073** adds `function_ztmm_links`, keyed on function\nlineage so it applies to every questionnaire version, and seeds the ZTMF\n\u2192 ZTMM function mapping.\n- **`internal/decoderring`** reads Decoder Ring's\n`/api/v1/ztmm-mappings`:\n- It keeps the last good copy and revalidates with an ETag at most every\n15s.\n  - If Decoder Ring is down, it serves the cached copy marked stale.\n- Requests time out after 3s (room for Decoder Ring's STS check),\nredirects are refused and responses are size-capped.\n- **AWS identity instead of a shared key:** with\n`DECODER_RING_IAM_AUTH=true`, each mappings request carries a presigned\nSTS `GetCallerIdentity` URL signed with the API task role. No secret, no\nIAM grant. If credentials can't be loaded, the controls are hidden and\nthe API keeps running.\n- **PrivateLink dial address:** `DECODER_RING_ARS_DIAL_ADDR` connects to\nthe interface endpoint while keeping the URL's hostname for TLS, so no\nprivate DNS is needed.\n- **`GET /fismasystems/{id}/controls`** returns controls per function.\nIt is gated like any read of the system, and only Okta users get ARS\nlinks.\n- **`GET /fismasystems/{id}/controls/export`** returns the system's\ncontrols as .xlsx: Decoder Ring's whole-catalog export trimmed to them,\nwith a ZTMF questions sheet added.\n- Each API task keeps one copy of the whole-catalog export and\nrevalidates it against Decoder Ring's ETag at most once a minute. If\nDecoder Ring is down, it uses the last copy.\n- Per-user limit: burst 10, then one every 6 seconds. Over it, the API\nreturns 429.\n- **One FIPS level per system:** the controls response includes\n`profile` (level, HVA, and whether it came from the system record or\nInsights). The record wins; Insights fills in only when the record has\nnone and the OpDiv has Insights on. The export uses the same rule, so\nevery page marks the same controls.\n- **Full-stack dev, from #671 (merged into this branch):** `make\nfull-stack-up` now runs `scripts/full-stack.sh`, which starts Decoder\nRing, the API and the UI and waits until each answers. `make\nfull-stack-down` stops them, and there's a new `make full-stack-status`.\nIt also touches `frontend-env`, and the README has a new Full Stack\nsection.\n\n## Config\nEverything is off unless `DECODER_RING_ARS_URL` is set. Without it, the\ncontrols status is `disabled`, the UI hides the section, and the export\nreturns 404. Outside local and test, the URL must be https.\n\n| Variable | Purpose |\n|---|---|\n| `DECODER_RING_ARS_URL` | Where the API reaches Decoder Ring |\n| `DECODER_RING_ARS_PUBLIC_URL` | Base URL for browser links; when\nempty, no links are shown |\n| `DECODER_RING_ARS_DIAL_ADDR` | Deployed: the PrivateLink endpoint as\n`host:443`. Empty dials the URL's host |\n| `DECODER_RING_IAM_AUTH` | Deployed: `true` to send the signed identity\non the mappings request. Leave unset locally |\n| `DECODER_RING_ARS_OPDIVS` | OpDivs that read ARS; default `CMS` |\n\nThe NIST variables exist but stay unset for now. No Terraform changes\nare in this PR; the endpoint and tfvars are tracked in\nCMS-Enterprise/ztmf-misc#511. The contract is in Decoder Ring's\n`docs/architecture/ztmf-contract.md`\n(CMS-Enterprise/zt-decoder-ring#740).\n\n## Merge order\nAny order works. Without the variables, this deploys disabled, and the\nUI hides the section when the endpoint is missing or disabled.\n- Pairs with CMS-Enterprise/ztmf-ui (same branch name) and\nCMS-Enterprise/zt-decoder-ring#740.\n\n## After merge\nThese deploy switched off. To turn the feature on, dev first and then\nprod:\n1. **Decoder Ring infra:** PrivateLink endpoint service, a WAF entry for\nit, and `ZTMF_ROLE_ARN`. Tracked in CMS-Enterprise/zt-decoder-ring#775.\n2. **ZTMF infra:** the interface endpoint and `DECODER_RING_*` env vars,\nenabled once CMS-Enterprise/ztmf#664 and CMS-Enterprise/ztmf-ui#795 are\nboth deployed. Tracked in CMS-Enterprise/ztmf-misc#511.\n3. **Verify in dev, then prod:** the checklist in\nCMS-Enterprise/ztmf-misc#511.\n\n## Testing\n- `go test -short ./...`, `go vet`\n- `make test-integration`\n- Run locally against a local Decoder Ring.\n\n**Safe to merge with nothing configured** (no `DECODER_RING_*` set, the\nstate until CMS-Enterprise/ztmf-misc#511):\n- PR environment: the API starts, migration 0073 applies, the\nquestionnaire and Pillar Scores work as before (answers save), `GET\n/fismasystems/{id}/controls` returns `200 {\"status\":\"disabled\"}` and the\nexport returns 404.\n- Locally, on a copy of production-like data set back to `main`'s\nmigrations: 0073 applies on startup, its down migration reverts cleanly,\nand it applies again. Every existing read endpoint returns the same\nresponse as `main`'s API on the same data; only the two new routes\ndiffer.\n- Locally, CMS-Enterprise/ztmf-ui#795 against this API hides the\ncontrols, and `main`'s UI against it is unchanged.\n- Reverting after deploy: `main`'s API won't start on a database that\nhas run 0073 (migration version mismatch), so run 0073's down migration\nbefore rolling back, as with any migration.\n\n---------\n\nCo-authored-by: tarratsco <onix.tarratscalderon@aquia.us>",
+            "url": "https://github.com/CMS-Enterprise/ztmf/commit/27c9690245a2b3836f8d315385a98b803f04f484",
+            "author": "Calvin Costa",
+            "created_at": "2026-12-15T16:16:50+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "batcave-tf-mssql",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-mssql",
+        "description": "batCAVE Microsoft SQL Server Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-sqs",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-sqs",
+        "description": "batCAVE SQS Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-dynamodb",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-dynamodb",
+        "description": "batCAVE DynamoDB Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "sbom-harbor-ui",
+        "url": "https://github.com/CMS-Enterprise/sbom-harbor-ui",
+        "description": "Repository for the SBOM Harbor UI.",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-utilitybelt-data",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-utilitybelt-data",
+        "description": "batCAVE Terraform utility belt data",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-s3-replication",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-s3-replication",
+        "description": "batCAVE S3 replication Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-utility-belt",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-utility-belt",
+        "description": "batCAVE utility belt Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-db-s3-integration",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-db-s3-integration",
+        "description": null,
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-redis",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-redis",
+        "description": "batCAVE Redis Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-lambda",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-lambda",
+        "description": "batCAVE AWS Lambda Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-workflow-engine",
+        "url": "https://github.com/CMS-Enterprise/batcave-workflow-engine",
+        "description": "batCAVE workflow engine",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-knight-light",
+        "url": "https://github.com/CMS-Enterprise/batcave-knight-light",
+        "description": "batCAVE knight light demo application",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-omnibus",
+        "url": "https://github.com/CMS-Enterprise/batcave-omnibus",
+        "description": "batCAVE Omnibus",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-wt-sdl-reporting",
+        "url": "https://github.com/CMS-Enterprise/batcave-wt-sdl-reporting",
+        "description": "batCAVE Security Data Lake daily reporting automation",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-utility-belt-irsa",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-utility-belt-irsa",
+        "description": "batCAVE utility belt IRSA Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-eso",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-eso",
+        "description": "batCAVE External Secrets Operator Terraform module",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-workflow-engine-action",
+        "url": "https://github.com/CMS-Enterprise/batcave-workflow-engine-action",
+        "description": "This is your first repository",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "batcave-tf-ado-irsa",
+        "url": "https://github.com/CMS-Enterprise/batcave-tf-ado-irsa",
+        "description": "This is your first repository",
+        "archived": true,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": []
+      },
+      {
+        "name": "ztmf-ui",
+        "url": "https://github.com/CMS-Enterprise/ztmf-ui",
+        "description": "UI specific repository for the ZTMF Scoring Dashboard",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "fix(misc#543): let admins confirm carried-forward answers after a data call closes",
+            "url": "https://github.com/CMS-Enterprise/ztmf-ui/pull/798",
+            "created_at": "2026-12-17T17:14:37+00:00",
+            "updated_at": "2026-12-17T17:52:18+00:00",
+            "merged_at": "2026-12-17T17:52:15+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "costacalvin",
+            "is_new": true
+          },
+          {
+            "title": "fix(misc#404): make the app usable down to a 640px-wide window",
+            "url": "https://github.com/CMS-Enterprise/ztmf-ui/pull/797",
+            "created_at": "2026-12-08T21:57:09+00:00",
+            "updated_at": "2026-12-14T20:46:56+00:00",
+            "merged_at": "2026-12-14T20:46:53+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "tarratsco",
+            "is_new": false
+          },
+          {
+            "title": "feat(misc#446): show Decoder Ring controls on questions and Pillar Scores",
+            "url": "https://github.com/CMS-Enterprise/ztmf-ui/pull/795",
+            "created_at": "2026-12-07T17:32:44+00:00",
+            "updated_at": "2026-12-15T16:18:46+00:00",
+            "merged_at": "2026-12-15T16:18:44+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "costacalvin",
+            "is_new": false
+          }
+        ],
+        "commits": [
+          {
+            "message": "fix(misc#543): let admins confirm carried-forward answers after a data call closes (#798)\n\n* fix(misc#543): let admins confirm carried-forward answers after a data call closes\n\nThe API lets write admins confirm past the deadline, but the questionnaire hid the confirmation UI on every closed call. Show it to them on closed calls from FY26 on.\n\n* test(misc#543): wait for the answer in the pre-FY26 closed-call test\n\nAlso correct two comments about when Complete summarizes.",
+            "url": "https://github.com/CMS-Enterprise/ztmf-ui/commit/bb3d9cb76a40bdbfa2ca5578fc0545ff45902fcf",
+            "author": "Calvin Costa",
+            "created_at": "2026-12-17T17:52:14+00:00"
+          },
+          {
+            "message": "feat(misc#446): show Decoder Ring controls on questions and Pillar Scores (#795)\n\n* feat(misc#446): fetch a system's controls from the API\n\nuseSystemControls reads GET /fismasystems/{id}/controls for a set of\nfunctions in one request. VITE_DECODER_RING_LINKS_ENABLED turns on the\n\"View in Decoder Ring\" links; on in local dev only for now.\n\n* feat(misc#446): decide which controls a system needs, and which reach its next level\n\nA control is needed when the system's FIPS level (plus HVA) baseline lists\nit. It reaches the next level when it is also tagged at a maturity above\nthe answer, up to the FIPS target (Low Initial, Moderate Advanced, High\nOptimal).\n\n* feat(misc#446): show each question's Decoder Ring controls in the questionnaire\n\nChips in the section rail, the ones the system needs first, each linking to\nits page in Decoder Ring. The page reads every function's controls once, so\nmoving between questions makes no request.\n\n* feat(misc#446): show related and next-level controls on Pillar Scores\n\nA Related controls column in the question breakdown: how many the system\nneeds and how many reach its next level, expanding to the chips with the\nnext-level ones filled.\n\n* feat(misc#446): export a question's controls from Decoder Ring\n\nThe related controls card gets an export menu: the listed controls as Decoder\nRing's xlsx, or its export page with them picked. Hidden unless Decoder Ring\nis answering.\n\n* feat(misc#446): export a system's controls from Pillar Scores\n\nDownloads the API's Decoder Ring export with the system's questions and next\nlevel, for every question from the breakdown's header or for one from its open\ncontrols.\n\n* feat(misc#446): show Decoder Ring only while ZTMF can read it, and explain a rate-limited export\n\nThe Decoder Ring sections now show only while the API can read Decoder\nRing or serves its last copy, instead of an outage notice. Links and the\nexport menu follow the href and publicUrl the API sends, so the build-time\nVITE_DECODER_RING_LINKS_ENABLED flag is gone. A 429 on the Pillar Scores\nexport says the user has exported a lot in a short time.\n\n* fix(misc#446): hide controls for unanswered questions and empty systems, clearer export errors\n\nNext-level chips only show for answered questions, the system export only\nwhen some question has controls, and an open row closes once Decoder Ring\nstops answering. 429 and 404 exports get their own messages.\n\n* Target Optimal for HVA systems in next-level controls, drop issue refs\n\n* Read the system's FIPS profile from the controls response\n\nThe API now resolves the level once (record, else Insights) and returns it\nwith the controls, so the questionnaire card and Pillar Scores read it from\nthere instead of each computing it. Says so when the level is from Insights.\ncontrolProfileFor and the systemProfile props are gone.\n\n* fix(misc#446): address review on the controls card and breakdown\n\nRefetch controls on focus only while decoder ring answers, close a\npicked chip's details once the chip is hidden, and reset the breakdown's\nopen row on a new system or data call.",
+            "url": "https://github.com/CMS-Enterprise/ztmf-ui/commit/959041b5be770e48d0e8a3b5245af89bbb0b0615",
+            "author": "Calvin Costa",
+            "created_at": "2026-12-15T16:18:43+00:00"
+          },
+          {
+            "message": "fix(misc#404): make the app usable down to a 640px-wide window (#797)\n\n* fix(misc#404): drop the 800px minimum width on the app shell\n\nThe header bar, main area and the sign-in and server-error containers all\nset minWidth 800, so any window narrower than that scrolled sideways on\nevery page. The app now targets a 640px floor (a third of a 1080p screen),\nand the shell no longer forces anything wider.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* fix(misc#404): stop the hidden trend table from widening the OpDiv page\n\nvisuallyHidden sat directly on the screen-reader table. A table ignores\nthe 1px width, so the OpDiv dashboard scrolled sideways below about\n1070px. The hiding now sits on a wrapper div; the table and what it\nannounces are unchanged.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* fix(misc#404): let page headers, the datacall card and breadcrumbs wrap\n\nAt 640px the OpDiv dashboard's header buttons, the datacall card's\nopened/closes dates and the questionnaire's six-deep breadcrumb ran off\nthe right edge because each row was forced onto one line. They now wrap\nonto a second line. The questionnaire title also wraps as a unit instead\nof splitting the system name and \"Questionnaire\" into two columns.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* fix(misc#404): keep the questionnaire to two columns below 1280px\n\nAt 960px the pillar rail, question card and side cards shared one row,\nwhich left the question about 390px wide and wrapped Previous and Next\nonto two lines. Three columns now start at the lg breakpoint; between\n900 and 1280 the section progress and CISA cards sit under the question.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* fix(misc#404): hide the systems grid's reference columns below 1280px\n\nEvery column at its minimum width needs about 1310px, so on narrower\nwindows the Zero Trust score, progress and actions sat off to the right\ninside the grid's own scroll. Below the lg breakpoint the grid now hides\nData center, FIPS, ISSO and OpDiv, which the system page also shows.\nFIPS is included because without it the row actions were still cut off\nat 960. The column selector is disabled in this grid, so the hidden set\nnever overrides a user's choice.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* fix(misc#404): move the pillar radar legend under the chart\n\nThe recharts legend sat inside the 240px chart box. When the two data\ncall names wrapped it onto a second line, recharts did not move the\nradar up, so the legend covered the Applications label at 960 and\nbelow. The legend is now its own row under the chart and wraps freely.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* revert(misc#404): keep every systems grid column on narrow windows\n\nHiding Data center, FIPS, ISSO and OpDiv below 1280px removed data with\nno way to get it back. The grid now keeps every column and scrolls\nsideways inside itself, like the other wide grids.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* feat(misc#404): shade the systems grid's right edge while columns are hidden\n\nOn a narrow window the systems grid scrolls sideways inside itself, but\nnothing showed that more columns sat past the edge. A soft shade now\ncovers the right edge until the user scrolls to the last column. Column\npinning would keep the actions in view instead, but that is a DataGrid\nPro feature.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* feat(misc#404): keep the systems grid's actions column in view while it scrolls\n\nOn a narrow window the actions column scrolled off with the rest, so a\nuser had to scroll sideways to reach a row's buttons. It now sticks to\nthe grid's right edge, and the shade moves to its left side. DataGrid\nPro would pin the column; the free grid gets plain CSS sticky, with\nevery column rendered and the header shifted by the body's scroll.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* feat(misc#404): pin the actions column on the Users and OpDivs grids too\n\nThe systems grid's sticky actions column moves into a shared hook, so\nthe Users and Manage OpDivs grids get the same treatment. Keyboard focus\non a cell under the pinned column now scrolls it into view; the grid on\nits own scrolled such a cell to the right edge, behind the pinned\ncolumn. The shade now turns on only when a column sits under the pinned\none, not for the few pixels of filler the grid can scroll when every\ncolumn fits.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* fix(misc#404): let the Users, OpDivs and Events grid toolbars wrap\n\nThe Users toolbar never wrapped, so at 640px the search box shrank to a\nsliver and the OpDiv filter was cut off. The Users and OpDivs toolbars\nnow wrap onto more lines, and all three start wrapped lines on the left\nbelow 900px instead of leaving a ragged gap there.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* fix(misc#404): show cut-off admin names and emails on hover\n\nOn a narrow window the OpDiv dashboard's admin roster cuts long names\nand emails off with an ellipsis, and there was no way to read them.\nEach line now shows its full text in a tooltip. The name line's old\nnative title showed the email instead of the name.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* fix(misc#404): draw the radar legend labels in body text\n\nThe legend labels used their series color, and the Previous series gray\nfails AA contrast as text. The swatch keeps the series color.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* fix(misc#404): keep the pinned actions column in line and out of the way of clicks\n\nThe focus correction scrolled the grid on mouse focus too, so a press on\na partly hidden header or link could scroll the target away before the\nrelease. It now runs only for keyboard focus.\n\nWith scrollbars that always show, the pinned header sat a scrollbar's\nwidth right of its cells, and the focus correction and shade measured\nagainst it. The header now sits that far in, and both measure against a\nbody cell. The header also stops shifting once the body cells stop\nsticking, which kept it in line in grids that scroll a few pixels into\nthe empty filler cell. It now draws above the column separators.\n\nThe overflow hint now re-measures when the scroller or its content\nresizes, which catches flex columns changing width, and skips vertical\nscrolls and row swaps.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* fix(misc#404): match the pinned actions cell to tinted rows on hover\n\nPast-call rows lose their gray on hover and select, and the edit row's\nsolid cells hide the hover tint, so the pinned cell now follows both.\n\nRefs CMS-Enterprise/ztmf-misc#404\n\n* fix(misc#404): clear the grid's right-edge shade after the window narrows\n\nThe grid's content element shrinks with the window before the grid lays\nits columns out again, so the shade was measured against the old widths\nand stayed on until the next scroll. The new widths only show up as\ninline styles on the header cells, so a style change there now measures\nagain.\n\nRefs CMS-Enterprise/ztmf-misc#404",
+            "url": "https://github.com/CMS-Enterprise/ztmf-ui/commit/4e58d506ee5b0b2a490dffdf63c8052b5f1d151f",
+            "author": "tarratsco",
+            "created_at": "2026-12-14T20:46:52+00:00"
+          }
+        ],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "npd",
+        "url": "https://github.com/CMS-Enterprise/npd",
+        "description": "A modern version of a health provider directory to serve as a single source of truth for the benefit of all",
+        "archived": false,
+        "issues": [
+          {
+            "title": "backend: Return the current name first in Practitioner.name",
+            "url": "https://github.com/CMS-Enterprise/npd/issues/493",
+            "created_at": "2026-12-15T14:07:43+00:00",
+            "state": "open",
+            "author": "aks129",
+            "is_new": true
+          }
+        ],
+        "pulls": [
+          {
+            "title": "backend: Return the current name first in Practitioner.name",
+            "url": "https://github.com/CMS-Enterprise/npd/pull/494",
+            "created_at": "2026-12-16T19:56:37+00:00",
+            "updated_at": "2026-12-16T19:56:38+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "aks129",
+            "is_new": true
+          }
+        ],
+        "commits": [],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "power-platform-webres",
+        "url": "https://github.com/CMS-Enterprise/power-platform-webres",
+        "description": "Custom Web Reources for Microsoft Power Platform applications",
+        "archived": false,
+        "issues": [],
+        "pulls": [
+          {
+            "title": "removing required",
+            "url": "https://github.com/CMS-Enterprise/power-platform-webres/pull/69",
+            "created_at": "2026-12-16T19:03:20+00:00",
+            "updated_at": "2026-12-17T18:01:42+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "cheinrichs-oddball",
+            "is_new": true
+          },
+          {
+            "title": "adding helper text",
+            "url": "https://github.com/CMS-Enterprise/power-platform-webres/pull/68",
+            "created_at": "2026-12-16T17:38:11+00:00",
+            "updated_at": "2026-12-16T17:41:28+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "cheinrichs-oddball",
+            "is_new": true
+          },
+          {
+            "title": "adding three new templates for emails",
+            "url": "https://github.com/CMS-Enterprise/power-platform-webres/pull/67",
+            "created_at": "2026-12-16T17:11:47+00:00",
+            "updated_at": "2026-12-16T17:14:01+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "cheinrichs-oddball",
+            "is_new": true
+          },
+          {
+            "title": "Bump actions/setup-node from 6 to 7 in the major group",
+            "url": "https://github.com/CMS-Enterprise/power-platform-webres/pull/66",
+            "created_at": "2026-12-10T22:43:45+00:00",
+            "updated_at": "2026-12-17T22:43:01+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "dependabot[bot]",
+            "is_new": false
+          },
+          {
+            "title": "initial helper commit",
+            "url": "https://github.com/CMS-Enterprise/power-platform-webres/pull/65",
+            "created_at": "2026-12-09T18:30:52+00:00",
+            "updated_at": "2026-12-16T18:49:27+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "cheinrichs-oddball",
+            "is_new": false
+          }
+        ],
+        "commits": [],
+        "releases": [],
+        "topics": [
+          "html-css-javascript",
+          "microsoft-power-apps",
+          "microsoft-power-apps-model-driven-apps",
+          "microsoft-power-platform"
+        ],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "emmy-app",
+        "url": "https://github.com/CMS-Enterprise/emmy-app",
+        "description": null,
+        "archived": false,
+        "issues": [
+          {
+            "title": "ZAP Full Scan Report",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/issues/14",
+            "created_at": "2026-08-26T21:04:00+00:00",
+            "state": "open",
+            "author": "github-actions[bot]",
+            "is_new": false
+          }
+        ],
+        "pulls": [
+          {
+            "title": "FFS-5337: Use job wording in the employment flow",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/241",
+            "created_at": "2026-12-17T22:31:10+00:00",
+            "updated_at": "2026-12-17T22:45:03+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "tdooner",
+            "is_new": true
+          },
+          {
+            "title": "Unblock Dependabot CI",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/240",
+            "created_at": "2026-12-17T20:43:24+00:00",
+            "updated_at": "2026-12-17T21:01:53+00:00",
+            "merged_at": "2026-12-17T21:01:49+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "daphnegold",
+            "is_new": true
+          },
+          {
+            "title": "Bump debug from 1.11.1 to 1.11.2 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/239",
+            "created_at": "2026-12-17T19:51:22+00:00",
+            "updated_at": "2026-12-17T21:38:58+00:00",
+            "merged_at": "2026-12-17T21:38:56+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump puma from 8.0.4 to 8.2.0 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/238",
+            "created_at": "2026-12-17T19:50:56+00:00",
+            "updated_at": "2026-12-17T21:40:14+00:00",
+            "merged_at": "2026-12-17T21:40:11+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump css_parser from 3.4.0 to 3.6.0 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/237",
+            "created_at": "2026-12-17T19:50:30+00:00",
+            "updated_at": "2026-12-17T21:43:40+00:00",
+            "merged_at": "2026-12-17T21:43:38+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump autoprefixer from 10.7.0 to 10.7.1 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/236",
+            "created_at": "2026-12-17T19:50:09+00:00",
+            "updated_at": "2026-12-17T21:43:15+00:00",
+            "merged_at": "2026-12-17T21:43:13+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump rubocop-rspec from 3.10.2 to 3.11.0 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/235",
+            "created_at": "2026-12-17T19:50:05+00:00",
+            "updated_at": "2026-12-17T21:42:05+00:00",
+            "merged_at": "2026-12-17T21:42:02+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump prettier from 3.10.1 to 3.10.3 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/234",
+            "created_at": "2026-12-17T19:50:01+00:00",
+            "updated_at": "2026-12-17T21:41:17+00:00",
+            "merged_at": "2026-12-17T21:41:14+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump @scalar/api-reference from 1.85.0 to 1.88.0 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/233",
+            "created_at": "2026-12-17T19:49:50+00:00",
+            "updated_at": "2026-12-17T21:59:02+00:00",
+            "merged_at": "2026-12-17T21:59:00+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump vite from 8.4.0 to 8.4.3 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/232",
+            "created_at": "2026-12-17T19:49:36+00:00",
+            "updated_at": "2026-12-17T21:40:40+00:00",
+            "merged_at": "2026-12-17T21:40:38+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump rails_semantic_logger from 5.2.0 to 5.4.0 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/231",
+            "created_at": "2026-12-17T19:49:35+00:00",
+            "updated_at": "2026-12-17T21:55:40+00:00",
+            "merged_at": null,
+            "state": "closed",
+            "merged": false,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump postcss from 8.5.33 to 8.5.35 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/230",
+            "created_at": "2026-12-17T19:49:23+00:00",
+            "updated_at": "2026-12-17T21:42:55+00:00",
+            "merged_at": null,
+            "state": "closed",
+            "merged": false,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "FFS-5342 Add common questions section to landing and activity hub screens (CE / Unpaid)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/229",
+            "created_at": "2026-12-17T14:19:50+00:00",
+            "updated_at": "2026-12-17T20:42:26+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "ccvetter",
+            "is_new": true
+          },
+          {
+            "title": "FFS-5315: Add common questions section to validated employment flow (Employment-focused)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/228",
+            "created_at": "2026-12-15T23:59:31+00:00",
+            "updated_at": "2026-12-17T17:04:03+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "daphnegold",
+            "is_new": true
+          },
+          {
+            "title": "FFS-5180: Automate release cutting",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/227",
+            "created_at": "2026-12-15T19:47:07+00:00",
+            "updated_at": "2026-12-17T20:58:56+00:00",
+            "merged_at": "2026-12-17T19:48:22+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "bencalegari",
+            "is_new": true
+          },
+          {
+            "title": "FFS-5313: Exiting a month-selection edit can remove saved hours and allow an incomplete report to be submitted",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/226",
+            "created_at": "2026-12-15T18:47:40+00:00",
+            "updated_at": "2026-12-17T20:29:56+00:00",
+            "merged_at": "2026-12-17T20:22:29+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "jakewheeler",
+            "is_new": true
+          },
+          {
+            "title": "Release v0.23.0",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/225",
+            "created_at": "2026-12-15T17:07:58+00:00",
+            "updated_at": "2026-12-15T17:28:00+00:00",
+            "merged_at": "2026-12-15T17:27:57+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "daphnegold",
+            "is_new": true
+          },
+          {
+            "title": "Bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /infra/test in the go_modules group across 1 directory",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/224",
+            "created_at": "2026-12-15T16:19:41+00:00",
+            "updated_at": "2026-12-15T16:42:20+00:00",
+            "merged_at": "2026-12-15T16:42:12+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "FFS-5311 Implement \"Stale Tab\" page and detect stale-tab sessions",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/223",
+            "created_at": "2026-12-15T15:24:52+00:00",
+            "updated_at": "2026-12-17T23:14:34+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "ccvetter",
+            "is_new": true
+          },
+          {
+            "title": "Bump gpgme from 2.0.25 to 2.1.2 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/222",
+            "created_at": "2026-12-14T08:45:51+00:00",
+            "updated_at": "2026-12-14T19:13:53+00:00",
+            "merged_at": "2026-12-14T19:13:50+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump redis from 6.0.0 to 6.1.1 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/221",
+            "created_at": "2026-12-14T08:45:35+00:00",
+            "updated_at": "2026-12-14T19:28:40+00:00",
+            "merged_at": "2026-12-14T19:28:38+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump net-ssh from 8.2.0 to 8.3.0 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/220",
+            "created_at": "2026-12-14T08:45:19+00:00",
+            "updated_at": "2026-12-14T19:29:38+00:00",
+            "merged_at": "2026-12-14T19:29:36+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump net-imap from 0.6.8 to 0.6.9 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/219",
+            "created_at": "2026-12-14T08:45:01+00:00",
+            "updated_at": "2026-12-14T19:32:47+00:00",
+            "merged_at": "2026-12-14T19:32:45+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "Bump mixpanel-ruby from 3.4.0 to 3.6.0 in /app",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/218",
+            "created_at": "2026-12-14T08:44:44+00:00",
+            "updated_at": "2026-12-14T18:25:52+00:00",
+            "merged_at": "2026-12-14T18:25:50+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "dependabot[bot]",
+            "is_new": true
+          },
+          {
+            "title": "No Ticket: Remove Krista from reviewer lottery temporarily",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/217",
+            "created_at": "2026-12-11T23:24:06+00:00",
+            "updated_at": "2026-12-11T23:50:38+00:00",
+            "merged_at": "2026-12-11T23:50:36+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "krista-skylight",
+            "is_new": true
+          },
+          {
+            "title": "FFS-4839: Catch and alert on Argyle 5xx errors",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/216",
+            "created_at": "2026-12-11T22:24:43+00:00",
+            "updated_at": "2026-12-17T19:49:15+00:00",
+            "merged_at": "2026-12-15T18:01:28+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "bencalegari",
+            "is_new": true
+          },
+          {
+            "title": "FFS-5333: Consolidate into one \"Uploaded documents\" list on doc upload pages",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/215",
+            "created_at": "2026-12-11T19:23:41+00:00",
+            "updated_at": "2026-12-17T19:50:15+00:00",
+            "merged_at": "2026-12-15T18:14:46+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "jakewheeler",
+            "is_new": true
+          },
+          {
+            "title": "fix: patch Dockerfile for OS-level CVEs flagged by Trivy/Anchore",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/214",
+            "created_at": "2026-12-11T09:09:50+00:00",
+            "updated_at": "2026-12-14T18:07:04+00:00",
+            "merged_at": "2026-12-14T18:07:02+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "github-actions[bot]",
+            "is_new": true
+          },
+          {
+            "title": "FFS-5314: Add common questions section to self-attested employment flow (Employment-focused)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/213",
+            "created_at": "2026-12-10T23:17:06+00:00",
+            "updated_at": "2026-12-15T16:49:05+00:00",
+            "merged_at": "2026-12-15T16:41:41+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "daphnegold",
+            "is_new": false
+          },
+          {
+            "title": "FFS-5167 Update error text and location for doc uploads",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/212",
+            "created_at": "2026-12-10T19:17:04+00:00",
+            "updated_at": "2026-12-15T15:14:40+00:00",
+            "merged_at": "2026-12-15T15:07:34+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "krista-skylight",
+            "is_new": false
+          },
+          {
+            "title": "FFS-5326 LA JSON transmission fails on null has_other_jobs",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/209",
+            "created_at": "2026-12-10T17:47:38+00:00",
+            "updated_at": "2026-12-17T19:51:35+00:00",
+            "merged_at": "2026-12-16T18:08:58+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "ccvetter",
+            "is_new": false
+          },
+          {
+            "title": "FFS-5319 Removing a saved document also removes a newly uploaded document from the form",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/208",
+            "created_at": "2026-12-10T16:35:20+00:00",
+            "updated_at": "2026-12-11T13:58:44+00:00",
+            "merged_at": "2026-12-11T13:51:41+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "ccvetter",
+            "is_new": false
+          },
+          {
+            "title": "FFS-5168: \"Uploaded documents\" section added to review pages",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/207",
+            "created_at": "2026-12-10T16:02:16+00:00",
+            "updated_at": "2026-12-14T19:49:31+00:00",
+            "merged_at": "2026-12-14T19:42:22+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "jakewheeler",
+            "is_new": false
+          },
+          {
+            "title": "FFS-5322: Fix income report showing duplicating/mislabeling doc_id",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/206",
+            "created_at": "2026-12-10T01:33:50+00:00",
+            "updated_at": "2026-12-11T21:35:19+00:00",
+            "merged_at": "2026-12-11T21:28:36+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "bencalegari",
+            "is_new": false
+          },
+          {
+            "title": "FFS-5310 Implement \"Override\" page to let a user override their previous Emmy session",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/205",
+            "created_at": "2026-12-10T00:03:27+00:00",
+            "updated_at": "2026-12-17T19:51:01+00:00",
+            "merged_at": "2026-12-15T23:38:38+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "krista-skylight",
+            "is_new": false
+          },
+          {
+            "title": "FFS-5261: Add common questions section to job screener page (Employment-focused)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/204",
+            "created_at": "2026-12-09T22:04:50+00:00",
+            "updated_at": "2026-12-13T07:41:39+00:00",
+            "merged_at": "2026-12-10T17:03:18+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "daphnegold",
+            "is_new": false
+          },
+          {
+            "title": "Content edits on Education, CS, and WP doc upload pages",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/199",
+            "created_at": "2026-12-08T21:00:41+00:00",
+            "updated_at": "2026-12-11T17:25:27+00:00",
+            "merged_at": "2026-12-11T17:18:02+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "krista-skylight",
+            "is_new": false
+          },
+          {
+            "title": "[FFS-5043] review each job selected independently",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/195",
+            "created_at": "2026-12-08T19:57:45+00:00",
+            "updated_at": "2026-12-11T21:47:09+00:00",
+            "merged_at": null,
+            "state": "open",
+            "merged": false,
+            "author": "iannorriswork",
+            "is_new": false
+          },
+          {
+            "title": "FFS-5166 Add Emmy CE \"Help\" modal content",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/194",
+            "created_at": "2026-12-08T18:30:14+00:00",
+            "updated_at": "2026-12-13T07:40:45+00:00",
+            "merged_at": "2026-12-10T17:02:21+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "ccvetter",
+            "is_new": false
+          },
+          {
+            "title": "FFS-4047: Send custom app metrics to Datadog alongside New Relic",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/177",
+            "created_at": "2026-12-04T19:37:56+00:00",
+            "updated_at": "2026-12-15T16:18:18+00:00",
+            "merged_at": "2026-12-15T16:18:18+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "sean-navapbc",
+            "is_new": false
+          },
+          {
+            "title": "FFS-5061 Content: Fix minor spelling and capitalization inconsistencies",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/175",
+            "created_at": "2026-12-04T14:27:15+00:00",
+            "updated_at": "2026-12-17T19:51:54+00:00",
+            "merged_at": "2026-12-17T10:59:37+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "ccvetter",
+            "is_new": false
+          },
+          {
+            "title": "[FFS-5041] Support selecting multiple employments per payroll account",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/pull/164",
+            "created_at": "2026-12-01T21:45:49+00:00",
+            "updated_at": "2026-12-11T21:54:14+00:00",
+            "merged_at": "2026-12-11T21:47:06+00:00",
+            "state": "closed",
+            "merged": true,
+            "author": "iannorriswork",
+            "is_new": false
+          }
+        ],
+        "commits": [
+          {
+            "message": "Bump @scalar/api-reference from 1.85.0 to 1.88.0 in /app (#233)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/141c4e7d4436adb9674c8d6e5eb050ab1fe0887d",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-17T21:58:59+00:00"
+          },
+          {
+            "message": "Bump css_parser from 3.4.0 to 3.6.0 in /app (#237)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/842730c5fcb3be471feff6e11cd3e1c0793a7e63",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-17T21:43:38+00:00"
+          },
+          {
+            "message": "Bump autoprefixer from 10.7.0 to 10.7.1 in /app (#236)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/5a2d620104949cbd343b1c1e7e44a24afd6efd34",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-17T21:43:12+00:00"
+          },
+          {
+            "message": "Bump rubocop-rspec from 3.10.2 to 3.11.0 in /app (#235)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/954af36fa153f49c6a40f2b57353c8cfdb2949c7",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-17T21:42:01+00:00"
+          },
+          {
+            "message": "Bump prettier from 3.10.1 to 3.10.3 in /app (#234)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/1b12ad1d102eba190353bd85a92bb2382fae9e4e",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-17T21:41:13+00:00"
+          },
+          {
+            "message": "Bump vite from 8.4.0 to 8.4.3 in /app (#232)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/39dab85ff8d1eb388cf8e6351520bc74943dd83a",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-17T21:40:37+00:00"
+          },
+          {
+            "message": "Bump puma from 8.0.4 to 8.2.0 in /app (#238)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/427b2f44a276555aa94ff5b64f38ba04443b371d",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-17T21:40:10+00:00"
+          },
+          {
+            "message": "Bump debug from 1.11.1 to 1.11.2 in /app (#239)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/0698c3c0d12ef07e44d8aaf3e2b27350e734df70",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-17T21:38:55+00:00"
+          },
+          {
+            "message": "Unblock Dependabot CI (#240)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/c692bdff4537b895c0f93ac4c2b8b31f8b747192",
+            "author": "Daphne Gold",
+            "created_at": "2026-12-17T21:01:49+00:00"
+          },
+          {
+            "message": "FFS-5313: Exiting a month-selection edit can remove saved hours and allow an incomplete report to be submitted (#226)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/97a0a044f1b806ef75742e01a80ea7ec1a16d548",
+            "author": "Jake Wheeler",
+            "created_at": "2026-12-17T20:22:28+00:00"
+          },
+          {
+            "message": "FFS-5180: Automate release cutting (#227)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/db83b99e724beccf7b0d7bbfed9ec964dee695cd",
+            "author": "Ben Calegari",
+            "created_at": "2026-12-17T19:48:21+00:00"
+          },
+          {
+            "message": "FFS-5061 Content: Fix minor spelling and capitalization inconsistencies (#175)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/b8348f53bae47b7b9ac89ea17bf65523c79bb914",
+            "author": "Chris",
+            "created_at": "2026-12-17T10:59:36+00:00"
+          },
+          {
+            "message": "FFS-5326 LA JSON transmission fails on null has_other_jobs (#209)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/395c00a448be253a09c2106a055bf729f1388d8f",
+            "author": "Chris",
+            "created_at": "2026-12-16T18:08:57+00:00"
+          },
+          {
+            "message": "FFS-5310: Implement \"Override\" page to let a user override their previous Emmy session (#205)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/5f4fb0b1e454acebd5731e9ac5fc50245b918570",
+            "author": "krista-skylight",
+            "created_at": "2026-12-15T23:38:37+00:00"
+          },
+          {
+            "message": "FFS-5333: Consolidate into one \"Uploaded documents\" list on doc upload pages (#215)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/14e09491021e45e06f5a67ef4d9db67bbaca4966",
+            "author": "Jake Wheeler",
+            "created_at": "2026-12-15T18:14:45+00:00"
+          },
+          {
+            "message": "FFS-4839: Catch and alert on Argyle 5xx errors (#216)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/9f5398a51afdfdc1adf71beb2f8f38dcd9db0405",
+            "author": "Ben Calegari",
+            "created_at": "2026-12-15T18:01:27+00:00"
+          },
+          {
+            "message": "Release v0.23.0 (#225)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/0bdc5557f817ef6731c55de904292e2e4a8e3f7b",
+            "author": "Daphne Gold",
+            "created_at": "2026-12-15T17:27:57+00:00"
+          },
+          {
+            "message": "Bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /infra/test in the go_modules group across 1 directory (#224)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/eee755de0bf7b1089039756eb3cd3fade15e22cd",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-15T16:42:11+00:00"
+          },
+          {
+            "message": "FFS-5314: Add common questions section to self-attested employment flow (Employment-focused) (#213)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/a0a25a80cdfaf33b721603559d4cfffe9afae2d4",
+            "author": "Daphne Gold",
+            "created_at": "2026-12-15T16:41:40+00:00"
+          },
+          {
+            "message": "FFS-4047: Send custom app metrics to Datadog alongside New Relic (#177)\n\nCo-authored-by: Sean Thomas <sean.thomas@navapbc.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/81a760f3aafd3f94f0ed2031a2ddcedf51416222",
+            "author": "sean-navapbc",
+            "created_at": "2026-12-15T16:18:17+00:00"
+          },
+          {
+            "message": "FFS-5167 Update error text and location for doc uploads (#212)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/80a748dacfe942a7099afbd967271182250a6d58",
+            "author": "krista-skylight",
+            "created_at": "2026-12-15T15:07:33+00:00"
+          },
+          {
+            "message": "FFS-5168: \"Uploaded documents\" section added to review pages (#207)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/5f19bb65b9cb9437cf5b00718c246c5a215616ec",
+            "author": "Jake Wheeler",
+            "created_at": "2026-12-14T19:42:22+00:00"
+          },
+          {
+            "message": "Bump net-imap from 0.6.8 to 0.6.9 in /app (#219)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/addced23fc3d684c99ba8c2127105bcb037522a2",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-14T19:32:44+00:00"
+          },
+          {
+            "message": "Bump net-ssh from 8.2.0 to 8.3.0 in /app (#220)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/7d91824d5084b5db48d64f3794c5ece99c87b0f1",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-14T19:29:35+00:00"
+          },
+          {
+            "message": "Bump redis from 6.0.0 to 6.1.1 in /app (#221)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/5223abebf9bbd30edf6d7c189efab0277efccbaf",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-14T19:28:37+00:00"
+          },
+          {
+            "message": "Bump gpgme from 2.0.25 to 2.1.2 in /app (#222)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/c7af01bcdca4a02d1a17855132d521807bdb48a9",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-14T19:13:50+00:00"
+          },
+          {
+            "message": "Bump mixpanel-ruby from 3.4.0 to 3.6.0 in /app (#218)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/ab889d41b9f3b56bdb49d75ced4cf60d8df6ada6",
+            "author": "dependabot[bot]",
+            "created_at": "2026-12-14T18:25:49+00:00"
+          },
+          {
+            "message": "fix: patch Dockerfile for OS-level CVEs flagged by Trivy/Anchore (#214)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/81bb7291f818ae89ecb97575e9170fa7174368a9",
+            "author": "github-actions[bot]",
+            "created_at": "2026-12-14T18:07:01+00:00"
+          },
+          {
+            "message": "No Ticket: Remove Krista from reviewer lottery temporarily (#217)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/c6d2db2a0d519ea175abb6272f90759315f6f5ac",
+            "author": "krista-skylight",
+            "created_at": "2026-12-11T23:50:35+00:00"
+          },
+          {
+            "message": "[FFS-5041] Support selecting multiple employments per payroll account (#164)\n\nCo-authored-by: Ian Norris <iannorris@Ians-MacBook-Pro.local>\nCo-authored-by: Junie <junie@jetbrains.com>",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/4bb3286806a493b6cd881edf12ae84db332ce968",
+            "author": "iannorriswork",
+            "created_at": "2026-12-11T21:47:06+00:00"
+          },
+          {
+            "message": "FFS-5322: Fix income report showing duplicating/mislabeling doc_id (#206)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/fd1a9d4ef297b62dbbf4eba080ff2c1c77d9944a",
+            "author": "Ben Calegari",
+            "created_at": "2026-12-11T21:28:36+00:00"
+          },
+          {
+            "message": "Content edits on Education, CS, and WP doc upload pages (#199)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/f70e91f48150d81bb9bf08a18840693ef23fbc97",
+            "author": "krista-skylight",
+            "created_at": "2026-12-11T17:18:01+00:00"
+          },
+          {
+            "message": "FFS-5319 Removing a saved document also removes a newly uploaded document from the form (#208)",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/commit/b829a5da55705a05377fa9dcca3fb7f13dd2d194",
+            "author": "Chris",
+            "created_at": "2026-12-11T13:51:40+00:00"
+          }
+        ],
+        "releases": [
+          {
+            "name": "v0.23.0",
+            "body": "**MAJOR**\r\n\r\n\ud83d\udcdd *Emmy Income only user facing changes*\r\n- Fix income report showing duplicating/mislabeling doc_id [(#206)](https://github.com/CMS-Enterprise/emmy-app/pull/206) - Ben Calegari [[FFS-5322]](https://jiraent.cms.gov/browse/FFS-5322)\r\n\r\n\ud83c\udfc6 *Emmy CE only user facing changes*\r\n- Add common questions section to self-attested employment flow (Employment-focused) [(#213)](https://github.com/CMS-Enterprise/emmy-app/pull/213) - Daphne Gold [[FFS-5314]](https://jiraent.cms.gov/browse/FFS-5314)\r\n- Update error text and location for doc uploads [(#212)](https://github.com/CMS-Enterprise/emmy-app/pull/212) - krista-skylight [[FFS-5167]](https://jiraent.cms.gov/browse/FFS-5167)\r\n- \"Uploaded documents\" section added to review pages [(#207)](https://github.com/CMS-Enterprise/emmy-app/pull/207) - Jake Wheeler [[FFS-5168]](https://jiraent.cms.gov/browse/FFS-5168)\r\n- Support selecting multiple employments per payroll account [(#164)](https://github.com/CMS-Enterprise/emmy-app/pull/164) - iannorriswork [[FFS-5041]](https://jiraent.cms.gov/browse/FFS-5041)\r\n- Content edits on Education, CS, and WP doc upload pages [(#199)](https://github.com/CMS-Enterprise/emmy-app/pull/199) - krista-skylight\r\n- Removing a saved document also removes a newly uploaded document from the form [(#208)](https://github.com/CMS-Enterprise/emmy-app/pull/208) - Chris [[FFS-5319]](https://jiraent.cms.gov/browse/FFS-5319)\r\n- Remove renewal references in success and hub pages [(#173)](https://github.com/CMS-Enterprise/emmy-app/pull/173) - Ben Calegari [[FFS-5150]](https://jiraent.cms.gov/browse/FFS-5150)\r\n- Add months required helper text [(#197)](https://github.com/CMS-Enterprise/emmy-app/pull/197) - Ben Calegari [[FFS-5151]](https://jiraent.cms.gov/browse/FFS-5151)\r\n- Replace \"employment\" references with \"unpaid work\" on unpaid work review and submit screens [(#178)](https://github.com/CMS-Enterprise/emmy-app/pull/178) - krista-skylight [[FFS-5153]](https://jiraent.cms.gov/browse/FFS-5153)\r\n- Standardize the Add documents section [(#198)](https://github.com/CMS-Enterprise/emmy-app/pull/198) - Tom Dooner [[FFS-5161]](https://jiraent.cms.gov/browse/FFS-5161)\r\n- Add common questions section to job screener page (Employment-focused) [(#204)](https://github.com/CMS-Enterprise/emmy-app/pull/204) - Daphne Gold [[FFS-5261]](https://jiraent.cms.gov/browse/FFS-5261)\r\n- Add Emmy CE \"Help\" modal content [(#194)](https://github.com/CMS-Enterprise/emmy-app/pull/194) - Chris [[FFS-5166]](https://jiraent.cms.gov/browse/FFS-5166)\r\n- Content edits for CE Employment and Unpaid work doc upload page  [(#196)](https://github.com/CMS-Enterprise/emmy-app/pull/196) - Jake Wheeler [[FFS-5160]](https://jiraent.cms.gov/browse/FFS-5160)\r\n- Create reusable common questions component, add to landing page (Employment-focused) [(#201)](https://github.com/CMS-Enterprise/emmy-app/pull/201) - Daphne Gold [[FFS-5260]](https://jiraent.cms.gov/browse/FFS-5260)\r\n\r\n\u2699\ufe0f *Other/Maintenance (Not user facing)*\r\n- Bump github.com/klauspost/compress, net-imap, net-ssh, redis, gpgme, mixpanel-ruby\r\n- Send custom app metrics to Datadog alongside New Relic [(#177)](https://github.com/CMS-Enterprise/emmy-app/pull/177) - sean-navapbc [[FFS-4047]](https://jiraent.cms.gov/browse/FFS-4047)\r\n- fix: patch Dockerfile for OS-level CVEs flagged by Trivy/Anchore [(#214)](https://github.com/CMS-Enterprise/emmy-app/pull/214) - github-actions[bot]\r\n- No Ticket: Remove Krista from reviewer lottery temporarily [(#217)](https://github.com/CMS-Enterprise/emmy-app/pull/217) - krista-skylight\r\n- Add ruby-upgrade skill [(#127)](https://github.com/CMS-Enterprise/emmy-app/pull/127) - sean-navapbc\r\n- Cleanup Rspec output / deprecation warnings [(#200)](https://github.com/CMS-Enterprise/emmy-app/pull/200) - Ben Calegari\r\n\r\nSee the full diff: https://github.com/CMS-Enterprise/emmy-app/compare/v0.22.0..0bdc5557f817ef6731c55de904292e2e4a8e3f7b",
+            "url": "https://github.com/CMS-Enterprise/emmy-app/releases/tag/v0.23.0",
+            "published_at": "2026-12-15T17:39:19+00:00",
+            "created_at": "2026-12-15T17:27:57+00:00",
+            "is_draft": false,
+            "is_prerelease": false,
+            "author": "daphnegold",
+            "tag_name": "v0.23.0"
+          }
+        ],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": []
+      },
+      {
+        "name": "esmd-ext-fhir-client-python",
+        "url": "https://github.com/CMS-Enterprise/esmd-ext-fhir-client-python",
+        "description": "External-facing copy of esmd-fhir-client-python, master branch only. Source: github.cms.gov/Unissant-esMD-devGroup/esmd-fhir-client-python",
+        "archived": false,
+        "issues": [],
+        "pulls": [],
+        "commits": [],
+        "releases": [],
+        "topics": [],
+        "contributors": [],
+        "changelog_entries": [
+          {
+            "version": "1.0.0",
+            "date": null,
+            "changes": [
+              {
+                "category": "Added",
+                "items": [
+                  "**Shared Utilities Package**: Created `esmd_shared` package to eliminate code duplication",
+                  "Enhanced `EsmdAuthClient` with token caching, better error handling, and type hints",
+                  "Improved `ConfigUtility` with environment variable support and validation",
+                  "Advanced `logger` module with file rotation and configurable formatting",
+                  "**Comprehensive Documentation**: Complete README.md with installation, usage, and API documentation",
+                  "**Development Tools**: Added Makefile with common development commands",
+                  "**Environment Variable Support**: All configuration can now be set via environment variables",
+                  "**Configuration Templates**: Added `config.yaml.template` and `environment.template`",
+                  "**Secure Configuration**: Sensitive data (client secrets) now prefer environment variables",
+                  "**Configuration Validation**: Added validation methods for required configuration",
+                  "**Pytest Configuration**: Complete pytest setup with coverage reporting",
+                  "**Test Fixtures**: Comprehensive shared fixtures in `tests/conftest.py`",
+                  "**Unit Tests**: Sample unit tests for shared utilities with proper mocking",
+                  "**Test Categories**: Markers for unit, integration, network, and slow tests",
+                  "**Requirements with Version Pinning**: Secure, pinned dependencies in `requirements.txt`",
+                  "**Comprehensive setup.py**: Proper package configuration with optional dependencies",
+                  "**Type Checking**: mypy configuration for strict type checking",
+                  "**Code Quality Tools**: flake8, black, and other development tools",
+                  "**Git Integration**: Comprehensive .gitignore for Python projects",
+                  "**Code Quality**: Pre-commit hooks support and quality checks",
+                  "**CLI Tools**: Entry points for command-line usage",
+                  "**Development Workflow**: Quick setup with `make setup`"
+                ]
+              },
+              {
+                "category": "Changed",
+                "items": [
+                  "**Type Hints**: Added comprehensive type annotations throughout shared utilities",
+                  "**Error Handling**: Standardized and improved error handling patterns",
+                  "**Logging**: Enhanced logging with structured output and rotation",
+                  "**Code Structure**: Better separation of concerns and modularity",
+                  "**Dependency Security**: Pinned versions to prevent security vulnerabilities",
+                  "**Credential Management**: Moved sensitive data to environment variables",
+                  "**Token Management**: Added token caching and expiration handling",
+                  "**Configuration Security**: Warnings for insecure configuration practices",
+                  "**API Documentation**: Comprehensive docstrings and type information",
+                  "**Usage Examples**: Clear examples for each module and common use cases",
+                  "**Configuration Guide**: Detailed configuration options and best practices",
+                  "**Development Guide**: Setup instructions and contribution guidelines"
+                ]
+              },
+              {
+                "category": "Fixed",
+                "items": [
+                  "**Code Duplication**: Eliminated duplicate files across modules",
+                  "**Import Issues**: Fixed circular imports and dependency issues",
+                  "**Configuration Loading**: Improved config file discovery and error handling",
+                  "**Token Refresh**: Fixed token expiration and refresh logic",
+                  "**Package Structure**: Proper Python package hierarchy",
+                  "**Dependency Management**: Cleaner dependency resolution",
+                  "**Module Isolation**: Better separation between modules",
+                  "**Testing Infrastructure**: Reliable test setup and execution"
+                ]
+              },
+              {
+                "category": "Security",
+                "items": [
+                  "**Dependency Pinning**: All dependencies are pinned to specific versions",
+                  "**Environment Variables**: Sensitive configuration moved to environment variables",
+                  "**Token Security**: Improved token handling and storage",
+                  "**Input Validation**: Better validation of configuration and input data",
+                  "**Token Caching**: Reduced authentication overhead with intelligent caching",
+                  "**Configuration Caching**: Config loaded once and reused",
+                  "**Logging Optimization**: Efficient logging with rotation and proper levels",
+                  "**Request Optimization**: Better connection handling and timeouts",
+                  "**Testing Pipeline**: Automated testing with coverage reporting",
+                  "**Code Quality Pipeline**: Linting, formatting, and type checking",
+                  "**Build System**: Proper packaging and distribution setup",
+                  "**Documentation Pipeline**: Automated documentation generation",
+                  "--",
+                  "**Import Paths**: Some import paths have changed due to shared utilities",
+                  "**Configuration**: Some configuration keys may have changed",
+                  "**Dependencies**: Minimum Python version is now 3.9+",
+                  "**File Structure**: Some files have been moved or consolidated",
+                  "--"
+                ]
+              }
+            ]
+          },
+          {
+            "version": "1.1.0",
+            "date": null,
+            "changes": [
+              {
+                "category": "Added",
+                "items": [
+                  "**ProviderDeliveryAck**:  Added the Provider Delivery Ack module with proper logging and exception handling.",
+                  "**AuthAPI**: Added code to enforce the required User-Agent header, as some clients were not populating this header. The User-Agent header is mandatory for all API calls."
+                ]
+              },
+              {
+                "category": "Fixed",
+                "items": [
+                  "**NotificationScheduler**: Fixed invalid search parameters by replacing them with valid parameters, updated the request/response processing logic, and added logging.",
+                  "**DocumentRefScheduler**: Fixed invalid search parameters by replacing them with valid parameters, updated the request/response processing logic, and added logging."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "period": {
+      "start": "2026-12-11",
+      "end": "2026-12-18"
+    },
+    "generated_at": "2026-12-18T04:20:49.804966+00:00",
+    "total_repo_count": 77
+  }
+}
