@@ -1,0 +1,21 @@
+Weekly Changelog Summary* (2026-12-18 to 2026-12-25)
+
+• 18 of 195 repos with activity
+• 60 commits | 86 PRs | 3 issues
+
+*Key Changes:*
+• outbounder: Added **`outbounder check <folder> --tier <1–4>`** for a clone on your computer. It writes `tierN-checklist.md` (for example `tier2-checklist.md`) and `report.json` to the output folder and prints a short summary. While it runs, a terminal shows which step it's on; piped output and CI logs never contain that line. Exit codes: 0 clear, 1 blocked, 2 couldn't run.
+• outbounder: Added **Repository hygiene checks**, using each tier's rules and checklist from repo-scaffolder (`repo-scaffolder@172e445ce022`). Each required section must really be there and really be filled in: not missing, commented out, empty or still template text.
+• codejson-schemas: Added `identifier` field — a persistent unique ID used to track an asset across renames/migrations. Added to `properties` (right after `name`) and to `required`.
+• codejson-schemas: Added `downloads` property added to `reuseFrequency.properties`, alongside the existing `forks` and `clones`.
+• codejson-schemas: Changed `$id` updated to `https://gsa-share-it.github.io/code-json-schema.json` (reflecting the repository's move from the `DSACMS` org to `GSA-SHARE-IT`).
+• codejson-schemas: Added `feedbackMechanism` (singular)
+• codejson-schemas: Added `version`, `homepageURL`, `downloadURL`, `disclaimerURL`, `disclaimerText`, `relatedCode`, `reusedCode`, `partners` added as optional fields, taken from original [M-16-21 code.json schema](https://github.com/GSA/code-gov-data/tree/master/schemas)
+• codejson-schemas: Changed Migrated `$schema` dialect from `draft-04` to `2020-12` and introduced a formal `$id` (`https://dsacms.github.io/code-json-schema.json`).
+
+*Most Active Repos:*
+• *emmy-app*: 28 commits, 32 PRs
+• *mint-app*: 7 commits, 20 PRs
+• *power-platform-webres*: 8 commits, 7 PRs
+• *ospo-guide*: 6 commits, 3 PRs
+• *ztmf*: 1 commits, 7 PRs
