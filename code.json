@@ -25,7 +25,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 20786,
+  "laborHours": 21933,
   "reuseFrequency": {
     "forks": 3,
     "clones": 0
@@ -52,7 +52,7 @@
   "date": {
     "created": "2025-04-09T00:43:10Z",
     "lastModified": "2026-11-10T21:12:28Z",
-    "metadataLastUpdated": "2026-12-01T13:17:41.953Z"
+    "metadataLastUpdated": "2027-01-01T04:47:41.300Z"
   },
   "tags": [
     "cmsgov",
